@@ -158,7 +158,7 @@ nav a{
   color:rgba(255,255,255,.82);
 }
 
-.exhibition-announcement{
+.exhibition-announcement{color:inherit;text-decoration:none;cursor:pointer;
   margin:26px 0 0;
   padding:30px;
   display:grid;
@@ -225,7 +225,8 @@ nav a{
   text-transform:uppercase;
   white-space:nowrap;
 }
-.exhibition-link:hover{background:#772b25;color:#fff;}
+ .exhibition-link:hover{background:#772b25;color:#fff;}
+.exhibition-announcement:focus-visible{outline:3px solid #772b25;outline-offset:3px;}
 
 
 
@@ -601,7 +602,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   </div>
 </section>
 
-<section class="exhibition-announcement" aria-labelledby="geografias-title">
+<a class="exhibition-announcement" href="/geografias" aria-label="Open the Geografías exhibition page">
   <div class="exhibition-date" aria-label="December 11">
     <strong>11</strong>
     <span>DECEMBER</span>
@@ -613,10 +614,10 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <p>Galería Proyecta · Codo 2, Centro, San Miguel de Allende</p>
     <p>Elvia Samaniego · Pierre Valls · Roy Carrum · Indhira · Anak</p>
     <span class="exhibition-free">Free admission</span>
-    <a class="exhibition-link" href="/agenda#geografias">Cultural agenda ↗</a>
+    <span class="exhibition-link">Explore Geografías ↗</span>
   </div>
   <img class="exhibition-image" src="/geografias-pierre-valls.webp" alt="Pierre Valls painting his work for Geografías" loading="lazy" decoding="async">
-</section>
+</a>
 
 <section class="section" id="trazos-san-miguel-collection" aria-label="Featured collections" style="border-top:1px solid #ddd4c8;">
   <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:32px;align-items:stretch;">
