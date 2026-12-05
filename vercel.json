@@ -52,6 +52,11 @@
       "permanent": true
     },
     {
+      "source": "/geografias.html",
+      "destination": "/geografias",
+      "permanent": true
+    },
+    {
       "source": "/visit.html",
       "destination": "/visit",
       "permanent": true
