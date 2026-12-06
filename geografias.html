@@ -34,7 +34,7 @@ nav a:hover{color:var(--wine)}
 h1,h2,h3{font-family:var(--serif);font-weight:400}
 h1{font-size:clamp(48px,7vw,86px);line-height:.96;margin:16px 0 20px}
 .hero-copy p{max-width:510px;color:#e5dfd7;font-size:17px}
-.hero-image{min-height:360px;width:100%;height:100%;object-fit:cover;object-position:center;background:#d7c8b5}
+.hero-image{min-height:360px;width:100%;height:100%;object-fit:cover;object-position:center;background:#d7c8b5}.hero-visual{position:relative;height:100%;min-height:360px;margin:0}.hero-credit{position:absolute;right:14px;bottom:12px;margin:0;padding:4px 8px;background:rgba(20,18,16,.62);color:#fff;font-size:12px;letter-spacing:.08em}
 .eventline{margin-top:30px;padding-top:18px;border-top:1px solid rgba(255,255,255,.27);font-size:13px;color:#e8d9ca}
 .eventline strong{display:block;color:white;font-size:15px;letter-spacing:.04em}
 .section{padding:56px 0;border-top:1px solid var(--line)}
@@ -58,7 +58,7 @@ footer{margin-top:48px;border-top:1px solid var(--line);padding:25px 0 10px;colo
 footer a{color:var(--ink);text-decoration:none}
 [hidden]{display:none!important}
 :focus-visible{outline:3px solid #bd8c6e;outline-offset:3px}
-@media(max-width:800px){.wrap{padding:20px}.hero{grid-template-columns:1fr;margin-top:22px}.hero-image{min-height:300px;max-height:430px;grid-row:1}.hero-copy{padding:30px 25px 34px}.hero-copy p{font-size:16px}.section{padding:42px 0}.gallery-strip{grid-template-columns:1fr}.gallery-strip img{height:300px}.artists{grid-template-columns:1fr}.event-card{align-items:flex-start;flex-direction:column}.event-card .free{flex:0 0 auto}header{align-items:flex-start}.brand img{height:34px}nav{gap:10px 14px;justify-content:flex-end}nav a{font-size:12px}}
+@media(max-width:800px){.wrap{padding:20px}.hero{grid-template-columns:1fr;margin-top:22px}.hero-visual{grid-row:1;min-height:300px;max-height:430px}.hero-image{min-height:300px;max-height:430px;grid-row:1}.hero-copy{grid-row:2;padding:30px 25px 34px}.hero-copy p{font-size:16px}.section{padding:42px 0}.gallery-strip{grid-template-columns:1fr}.gallery-strip img{height:300px}.artists{grid-template-columns:1fr}.event-card{align-items:flex-start;flex-direction:column}.event-card .free{flex:0 0 auto}header{align-items:flex-start}.brand img{height:34px}nav{gap:10px 14px;justify-content:flex-end}nav a{font-size:12px}}
 </style>
 </head>
 <body>
@@ -89,7 +89,7 @@ footer a{color:var(--ink);text-decoration:none}
       <span data-lang="en" hidden>Galería Proyecta · Codo 2, Centro · San Miguel de Allende</span>
     </div>
   </div>
-  <img class="hero-image" src="/roy-carrum-geografias.jpg" alt="Grabado de Roy Carrum en la exposición Geografías" fetchpriority="high">
+  <figure class="hero-visual"><img class="hero-image" src="/roy-carrum-geografias.jpg" alt="Grabado de Roy Carrum" fetchpriority="high"><figcaption class="hero-credit">Roy Carrum</figcaption></figure>
 </section>
 
 <section class="event-card" aria-label="Información de la exposición">
@@ -109,7 +109,7 @@ footer a{color:var(--ink);text-decoration:none}
   <div class="gallery-strip">
     <figure>
       <img src="/elvia-samaniego-nopales.jpg" alt="Elvia Samaniego frente a sus pinturas de nopales" loading="lazy" decoding="async" style="object-position:center 38%;">
-      <figcaption><span data-lang="es">Elvia Samaniego frente a sus nopales</span><span data-lang="en" hidden>Elvia Samaniego in front of her cactus paintings</span></figcaption>
+      <figcaption><span data-lang="es">Elvia Samaniego</span><span data-lang="en" hidden>Elvia Samaniego</span></figcaption>
     </figure>
     <figure>
       <img src="/geografias-pierre-valls.webp" alt="Pierre Valls pinta una obra para la exposición Geografías" loading="lazy" decoding="async">
