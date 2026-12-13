@@ -1,6 +1,15 @@
 (function () {
   const STORAGE_KEY = "gc-language";
   const dictionary = {
+    "Signature portrait": "Retrato de formato intermedio",
+    "A balanced format for a portrait with presence.": "Un formato equilibrado para un retrato con presencia.",
+    "Approx. 3–4 months": "Aprox. 3–4 meses",
+    "Initial drawing": "Dibujo inicial",
+    "Building light and shadow": "Construcción de luz y sombra",
+    "Color and final detail": "Color y detalle final",
+    "Full composition in progress": "Composición completa en proceso",
+    "Selected portraits in the studio": "Selección de retratos en el estudio",
+    "Indhira in her studio · San Miguel de Allende": "Indhira en su estudio · San Miguel de Allende",
     "Original Art in": "Arte original en",
     "Digital collection": "Colección digital",
     "Private viewing": "Visita privada",
