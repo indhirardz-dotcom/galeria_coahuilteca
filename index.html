@@ -470,6 +470,29 @@ footer a{
 .button-instagram{display:inline-flex;width:42px;height:42px;align-items:center;justify-content:center;padding:0;margin-top:20px;border:1px solid #d8d1c8;border-radius:50%;background:transparent;color:#716a62;transition:color .2s,border-color .2s,background .2s}
 .button-instagram svg{display:block;width:17px;height:17px}
 .button-instagram:hover{color:#171717;border-color:#9c9286;background:rgba(255,253,249,.65)}
+
+/* Bilingual visitor feedback — uses the existing language switch. */
+.gc-testimonials{padding:46px 0 50px;border-top:0;border-bottom:1px solid #ddd4c8}
+.gc-testimonials [data-review-lang="es"]{display:none}
+html[lang="es"] .gc-testimonials [data-review-lang="en"]{display:none}
+html[lang="es"] .gc-testimonials [data-review-lang="es"]{display:inline}
+.gc-testimonials-head{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;flex-wrap:wrap;margin-bottom:22px}
+.gc-testimonials h2{font:400 clamp(28px,3.4vw,42px)/1.13 Georgia,serif;margin:0 0 8px}
+.gc-testimonials-intro{font-size:15px;color:#5b5853;margin:0;line-height:1.5}
+.gc-testimonials-rating{border-left:2px solid #772b25;padding-left:18px;line-height:1.35}
+.gc-testimonials-rating strong{font:400 28px/1.15 Georgia,serif;color:#26211f}
+.gc-testimonials-stars{display:inline-block;color:#9a6625;letter-spacing:.08em;font-size:16px;margin-left:8px;white-space:nowrap}
+.gc-rating-source{display:block;font-size:12px;color:#5b5853;margin-top:6px}
+.gc-testimonials-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.gc-testimonial-card{background:#fffdf9;border:1px solid #e4dcd2;padding:20px;display:flex;flex-direction:column;min-width:0}
+.gc-testimonial-card p{font:400 17px/1.55 Georgia,serif;color:#292521;margin:0 0 18px}
+.gc-testimonial-card footer{margin-top:auto;border:0;padding:0;text-align:left;background:transparent;color:#625d56;font-size:12px}
+.gc-testimonial-links{display:flex;align-items:center;flex-wrap:wrap;gap:12px;margin-top:20px}
+.gc-testimonial-links a{display:inline-block;padding:12px 17px;border:1px solid #772b25;color:#772b25;font-size:13px;text-decoration:none;line-height:1.25}
+.gc-testimonial-links a:hover,.gc-testimonial-links a:focus-visible{background:#772b25;color:#fff}
+.gc-testimonial-note{font-size:12px;line-height:1.5;color:#666;margin:12px 0 0}
+@media(max-width:760px){.gc-testimonials{padding:34px 0}.gc-testimonials-head{align-items:flex-start;gap:16px}.gc-testimonials-grid{grid-template-columns:1fr;gap:10px}.gc-testimonial-card{padding:17px}.gc-testimonial-card p{font-size:16px;margin-bottom:12px}.gc-testimonial-links a{flex:1 1 auto;text-align:center}}
+
 </style>
 <style>
 /* Discreet first-visit newsletter popup */
@@ -599,6 +622,29 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <div class="shipping-note">
       · Worldwide shipping ·
     </div>
+  </div>
+</section>
+
+<section class="gc-testimonials" id="testimonials" aria-labelledby="gc-testimonials-title">
+  <div class="gc-testimonials-head">
+    <div>
+      <h2 id="gc-testimonials-title"><span data-review-lang="en" lang="en">Guest testimonials</span><span data-review-lang="es" lang="es">Testimonios de visitantes</span></h2>
+      <p class="gc-testimonials-intro"><span data-review-lang="en" lang="en">What guests appreciate about creating art with us.</span><span data-review-lang="es" lang="es">Lo que nuestros visitantes valoran de crear arte con nosotros.</span></p>
+    </div>
+    <div class="gc-testimonials-rating">
+      <strong>5.0 / 5</strong><span class="gc-testimonials-stars" aria-hidden="true">★★★★★</span>
+      <span class="gc-rating-source"><span data-review-lang="en" lang="en">Airbnb · 7 ratings · Checked December 2026</span><span data-review-lang="es" lang="es">Airbnb · 7 valoraciones · Consultado en diciembre de 2026</span></span>
+    </div>
+  </div>
+  <div class="gc-testimonials-grid">
+    <article class="gc-testimonial-card"><p><span data-review-lang="en" lang="en">Michelle highlighted how Indhira helped her partner return to art after two decades, with guidance that led to a beautiful oil-pastel drawing.</span><span data-review-lang="es" lang="es">Michelle destacó cómo Indhira ayudó a su pareja a retomar el arte tras dos décadas, guiándola hasta realizar una hermosa obra al pastel de óleo.</span></p><footer><span data-review-lang="en" lang="en">September 2026 · Airbnb</span><span data-review-lang="es" lang="es">Septiembre de 2026 · Airbnb</span></footer></article>
+    <article class="gc-testimonial-card"><p><span data-review-lang="en" lang="en">Cody’s three children enjoyed creating together. Their family appreciated Indhira’s ability to adapt her teaching to different skill levels.</span><span data-review-lang="es" lang="es">Los tres hijos de Cody disfrutaron creando juntos. Su familia valoró la capacidad de Indhira para adaptar la enseñanza a distintos niveles.</span></p><footer><span data-review-lang="en" lang="en">June 2026 · Airbnb</span><span data-review-lang="es" lang="es">Junio de 2026 · Airbnb</span></footer></article>
+    <article class="gc-testimonial-card"><p><span data-review-lang="en" lang="en">Veronica valued the welcoming atmosphere and personal guidance. The guests left feeling proud of their own artwork.</span><span data-review-lang="es" lang="es">Veronica valoró el ambiente acogedor y el acompañamiento personal. Los participantes se fueron orgullosos de sus propias obras.</span></p><footer><span data-review-lang="en" lang="en">March 2026 · Airbnb</span><span data-review-lang="es" lang="es">Marzo de 2026 · Airbnb</span></footer></article>
+  </div>
+  <p class="gc-testimonial-note"><span data-review-lang="en" lang="en">Selected feedback from guests of our Airbnb art experience, summarized in our own words. Read the original reviews on Airbnb.</span><span data-review-lang="es" lang="es">Selección de opiniones de participantes de nuestra experiencia en Airbnb, resumidas con nuestras propias palabras. Consulta las reseñas originales en Airbnb.</span></p>
+  <div class="gc-testimonial-links">
+    <a href="https://www.airbnb.com/experiences/6132122" target="_blank" rel="noopener noreferrer"><span data-review-lang="en" lang="en">Read guest reviews on Airbnb</span><span data-review-lang="es" lang="es">Leer reseñas en Airbnb</span> ↗</a>
+    <a href="https://www.google.com/maps/place/Galer%C3%ADa+Coahuilteca/@20.890851,-100.653445,15z/data=!4m6!3m5!1s0x842b51aab8d6103b:0x3b9d108536725a38!8m2!3d20.9115952!4d-100.7458325!16s%2Fg%2F11x7m68q1l" target="_blank" rel="noopener noreferrer"><span data-review-lang="en" lang="en">Explore our Google Maps reviews</span><span data-review-lang="es" lang="es">Ver opiniones en Google Maps</span> ↗</a>
   </div>
 </section>
 
