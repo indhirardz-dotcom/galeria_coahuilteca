@@ -106,9 +106,9 @@ footer{padding-top:34px;margin-top:50px;border-top:1px solid var(--line);font-si
 
 <section class="hero"><div><div class="kicker">Available Works · Galería Coahuilteca</div><h1>Fermigrante</h1></div><div><p class="intro">Original paintings exploring migration, movement and collective human presence. Each available work below shows its price and shipping to Mexico or the United States; contact us for a quote to other destinations.</p><div class="meta">Original work · San Miguel de Allende · Mexico & USA shipping · International quotes available</div><p class="purchase-note">To start a purchase, choose an available work and select Purchase via WhatsApp. The gallery will confirm availability, final shipping and payment options.</p></div></section>
 
-<section class="catalogue-shortcut" aria-label="Catalogue options"><p>Find works in the gallery below, or go straight to the full catalogue.</p><a class="catalogue-link" href="https://drive.google.com/file/d/1whmveMqqKoc9FXPI3P0bvsWpVN3VrTGe/view?usp=sharing" target="_blank" rel="noopener">Open full catalogue · PDF ↗</a></section>
+<section class="catalogue-shortcut" aria-label="Catalogue options"><p>Find works in the gallery below, or go straight to the full catalogue.</p><a class="catalogue-link" href="/catalogos/fermigrante-diciembre-2026.pdf" target="_blank" rel="noopener">Open full catalogue · PDF ↗</a></section>
 
-<div class="toolbar"><span>38 works available in catalogue</span><a href="/shop">← Back to shop</a></div>
+<div class="toolbar"><span>33 works available in catalogue</span><a href="/shop">← Back to shop</a></div>
 
 <p class="shipping-note">Shipping is shown with each work. Canvas works are carefully protected and shipped rolled, without wooden stretcher bars. Works on cotton paper are shipped carefully protected. Other destinations, stretched-canvas shipping and framed shipping are quoted individually.</p>
 
@@ -158,20 +158,19 @@ Request a custom work
 <div class="lightbox" id="lightbox" onclick="closeLightbox(event)"><button class="close" onclick="closeLightbox(event)" aria-label="Close">×</button><img id="lightboxImage" alt="Fermigrante artwork details"></div>
 
 
-<script src="/catalogue-data.js?v=1"></script>
+<script src="/catalogue-data.js?v=20261222-dic"></script>
 <script>
 const works = window.GC_ARTWORKS.fermigrante;
 
 const catalogue=document.getElementById('catalogue');
-const canvasSizes=[[120,100],[100,120],[100,120],[100,120],[80,80],[80,80],[120,120],[100,70],[70,80]];
 
 function round500(v){ return Math.max(1000,Math.round(v/500)*500); }
 function money(v){ return '$'+v.toLocaleString('en-US')+' MXN'; }
 function artPrice(v){ return 'MXN $'+v.toLocaleString('en-US'); }
 function approximateUSD(v){ return Math.round(v*1.65/30); }
-function shippingFor(index){
-  if(index>=9) return {mx:2800,us:4000};
-  const size=canvasSizes[index] || [80,80];
+function shippingFor(item){
+  if(item.format==='paper') return {mx:2800,us:4000};
+  const size=item.size || [80,80];
   const equivalent=Math.sqrt(size[0]*size[1]);
   return {mx:round500(100*equivalent-1500),us:round500(75*equivalent-500)};
 }
@@ -182,18 +181,17 @@ shippingCard.className='work shipping-card';
 shippingCard.innerHTML=`<button class="work-image" type="button" aria-label="View shipping information" onclick="openLightbox('${shippingFile}')"><img src="${shippingFile}" loading="lazy" alt="Fermigrante shipping information"></button><div class="samplebar"><span class="ref">Shipping information</span></div>`;
 catalogue.appendChild(shippingCard);
 
-const availableImageNumbers=Array.from({length:works.length+2},(_,index)=>index+2).filter(number=>number!==14&&number!==22);
-const removedWorkTitles = new Set(['Cielo Turquesa Oscuro','Cielo Turquesa Claro','Grises','Ambos Lados','Arriba y Abajo']);
-const visibleWorks = works.map((item,index)=>({item,index})).filter(({item})=>!removedWorkTitles.has(item.es));
-visibleWorks.forEach(({item,index},visibleIndex)=>{
+const visibleWorks = works.filter(item=>!item.excluded);
+
+visibleWorks.forEach((item,visibleIndex)=>{
   const n=item.n;
-  const file=`images/fermigrante-obra-${String(n).padStart(2,'0')}.webp`;
+  const file=item.image.replace(/^\//,'');
   const ref=`${item.es} / ${item.en}`;
   const cardNumber=String(visibleIndex+1).padStart(2,'0');
   const fig=document.createElement('figure');
   fig.className='work';
   fig.id='obra-'+String(n).padStart(2,'0'); fig.dataset.artId=item.id;
-  const ship=shippingFor(index);
+  const ship=shippingFor(item);
   const priceHTML=`<span class="price"><strong>${artPrice(item.priceMXN)}</strong><small>Aprox. USD $${approximateUSD(item.priceMXN).toLocaleString('en-US')}</small></span>`;
   const shippingHTML=`<span class="ship">Mexico shipping · ${money(ship.mx)}</span><span class="ship">USA shipping · ${money(ship.us)}</span>`;
   const artworkUrl=`https://galeriacoahuilteca.com/${file}`;
@@ -245,7 +243,7 @@ document.addEventListener('keydown',e=>{
 
 </script>
 
-  <script src="/catalogue-filters.js?v=1" defer></script>
+  <script src="/catalogue-filters.js?v=20261222-dic" defer></script>
   <script src="bilingual.js?v=20261222-cro" defer></script>
   <script src="/analytics-events.js?v=20261222-cro" defer></script>
   <script src="/artwork-magnifier.js?v=20261018-1" defer></script>
