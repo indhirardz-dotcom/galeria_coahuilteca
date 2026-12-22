@@ -523,6 +523,7 @@ footer{
   <!-- End Google Tag Manager -->
   <!-- Metricool website analytics -->
   <script>function loadScript(a){var b=document.getElementsByTagName("head")[0],c=document.createElement("script");c.type="text/javascript";c.src="https://tracker.metricool.com/resources/be.js";c.onreadystatechange=c.onload=function(){beTracker.t({hash:"8f10b71a6f6f0f1c246bbb7c8d45a559"})};b.appendChild(c)}loadScript();</script>
+<link rel="stylesheet" href="/catalogue-filters.css?v=1">
 </head>
 
 
@@ -554,6 +555,7 @@ footer{
   <nav aria-label="Main navigation">
   <a href="/">Home</a>
   <a href="/shop">Shop</a>
+  <a href="/collectors" data-cro-localized><span data-cro-lang="es">Coleccionistas</span><span data-cro-lang="en">Collectors</span></a>
   <a href="/portraits">Portraits</a>
   <a href="/experiences">Experiences</a>
   <a href="/agenda">Cultural agenda</a>
@@ -604,6 +606,18 @@ footer{
 
 
 
+<section class="section" id="available-art" data-cro-localized>
+<h2 class="gc-catalogue-title"><span data-cro-lang="es">Obras originales disponibles</span><span data-cro-lang="en">Available original artwork</span></h2><p style="color:var(--muted);line-height:1.6"><span data-cro-lang="es">Explora por artista, técnica, formato y presupuesto. Confirma disponibilidad y costo final con la galería.</span><span data-cro-lang="en">Explore by artist, medium, format and budget. Confirm availability and the final total with the gallery.</span></p>
+<div class="gc-quick"><a href="#available-art"><span data-cro-lang="es">Obra original</span><span data-cro-lang="en">Original artwork</span></a><a href="/retratos-indhira"><span data-cro-lang="es">Retratos por encargo</span><span data-cro-lang="en">Portrait commissions</span></a><a href="/jacarandas"><span data-cro-lang="es">Gráfica y ediciones</span><span data-cro-lang="en">Prints and editions</span></a><a href="/edd"><span data-cro-lang="es">Cerámica · proyecto</span><span data-cro-lang="en">Ceramics · project</span></a><a href="/collectors"><span data-cro-lang="es">Servicios para coleccionistas</span><span data-cro-lang="en">Collector services</span></a></div>
+<div class="gc-filter-region" data-cro-localized data-art-filters><div class="gc-filters">
+<label><span data-cro-lang="es">Buscar obra</span><span data-cro-lang="en">Search artwork</span><input type="search" data-gc-filter="search" placeholder="Title or artist" data-es="Título o artista" data-en="Title or artist"></label>
+<label><span data-cro-lang="es">Artista</span><span data-cro-lang="en">Artist</span><select data-gc-filter="artist" aria-label="Artist" data-es="Artista" data-en="Artist"><option value="" data-es="Todos" data-en="All">All</option><option value="Fermigrante" data-es="Fermigrante" data-en="Fermigrante">Fermigrante</option><option value="Indhira" data-es="Indhira" data-en="Indhira">Indhira</option></select></label><label><span data-cro-lang="es">Técnica</span><span data-cro-lang="en">Medium</span><select data-gc-filter="technique" aria-label="Medium" data-es="Técnica" data-en="Medium"><option value="" data-es="Todas" data-en="All">All</option><option value="painting" data-es="Pintura" data-en="Painting">Painting</option><option value="drawing" data-es="Dibujo al carboncillo" data-en="Charcoal drawing">Charcoal drawing</option></select></label>
+<label><span data-cro-lang="es">Precio (MXN)</span><span data-cro-lang="en">Price (MXN)</span><select data-gc-filter="price" aria-label="Price (MXN)" data-es="Precio (MXN)" data-en="Price (MXN)"><option value="" data-es="Todos" data-en="All">All</option><option value="low" data-es="Hasta $7,000" data-en="Up to $7,000">Up to $7,000</option><option value="mid" data-es="$7,001–$15,000" data-en="$7,001–$15,000">$7,001–$15,000</option><option value="high" data-es="Más de $15,000" data-en="Over $15,000">Over $15,000</option></select></label>
+<label><span data-cro-lang="es">Soporte</span><span data-cro-lang="en">Support</span><select data-gc-filter="format" aria-label="Support" data-es="Soporte" data-en="Support"><option value="" data-es="Todos" data-en="All">All</option><option value="paper" data-es="Papel" data-en="Paper">Paper</option><option value="canvas" data-es="Lienzo" data-en="Canvas">Canvas</option></select></label>
+<label><span data-cro-lang="es">Medidas (lado mayor)</span><span data-cro-lang="en">Size (longest side)</span><select data-gc-filter="size" aria-label="Size (longest side)" data-es="Medidas (lado mayor)" data-en="Size (longest side)"><option value="" data-es="Todas" data-en="All">All</option><option value="small" data-es="Hasta 80 cm" data-en="Up to 80 cm">Up to 80 cm</option><option value="medium" data-es="81–100 cm" data-en="81–100 cm">81–100 cm</option><option value="large" data-es="Más de 100 cm" data-en="Over 100 cm">Over 100 cm</option><option value="unknown" data-es="Consultar medidas" data-en="Dimensions on request">Dimensions on request</option></select></label>
+<label><span data-cro-lang="es">Disponibilidad</span><span data-cro-lang="en">Availability</span><select data-gc-filter="status" aria-label="Availability" data-es="Disponibilidad" data-en="Availability"><option value="available" data-es="Disponibles" data-en="Available">Available</option><option value="" data-es="Todas" data-en="All">All</option><option value="sold" data-es="Vendidas" data-en="Sold">Sold</option></select></label>
+<label><span data-cro-lang="es">Orden</span><span data-cro-lang="en">Sort</span><select data-gc-filter="sort" aria-label="Sort" data-es="Orden" data-en="Sort"><option value="" data-es="Selección de galería" data-en="Gallery selection">Gallery selection</option><option value="asc" data-es="Precio ascendente" data-en="Price: low to high">Price: low to high</option><option value="desc" data-es="Precio descendente" data-en="Price: high to low">Price: high to low</option></select></label>
+</div><div class="gc-filter-bottom"><p data-gc-results role="status" aria-live="polite"></p><button type="button" data-gc-reset><span data-cro-lang="es">Limpiar filtros</span><span data-cro-lang="en">Clear filters</span></button></div><p data-gc-empty hidden><span data-cro-lang="es">No encontramos obras con esos filtros. Prueba otra selección o pide asesoría.</span><span data-cro-lang="en">No works match these filters. Try another selection or request assistance.</span></p></div><div class="gc-art-grid" id="gc-shop-grid"></div><div class="gc-more-wrap"><button type="button" class="gc-more" data-gc-more><span data-cro-lang="es">Ver más obras</span><span data-cro-lang="en">Show more artworks</span></button></div><noscript><span data-cro-lang="es">Explora los catálogos de <a href="/fermigrante">Fermigrante</a> e <a href="/trazos-san-miguel">Indhira</a>.</span><span data-cro-lang="en">Explore the <a href="/fermigrante">Fermigrante</a> and <a href="/trazos-san-miguel">Indhira</a> catalogues.</span></noscript></section>
 <!-- ==============================
      ARTISTS
      ============================== -->
@@ -676,7 +690,7 @@ footer{
       class="collection"
       href="/retratos-indhira"
       style="
-        --art:url('luna-retratos .jpg');
+        --art:url('images/optimized/luna-retratos.webp');
         --position:center 30%;
       "
     >
@@ -850,8 +864,10 @@ footer{
 <a href="#top" class="back-to-top" aria-label="Volver arriba">↑</a>
 
 
-  <script src="bilingual.js?v=20260926-5" defer></script>
-  <script src="/analytics-events.js" defer></script>
+  <script src="/catalogue-data.js?v=1"></script>
+  <script src="/catalogue-filters.js?v=1" defer></script>
+  <script src="bilingual.js?v=20261222-cro" defer></script>
+  <script src="/analytics-events.js?v=20261222-cro" defer></script>
 </body>
 
 </html>

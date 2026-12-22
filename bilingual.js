@@ -1,6 +1,11 @@
 (function () {
   const STORAGE_KEY = "gc-language";
   const dictionary = {
+    "Collectors": "Coleccionistas",
+    "Collector services": "Servicios para coleccionistas",
+    "Personal artwork selection, private visits, commissions and shipping assistance.": "Selección personalizada de obra, visitas privadas, encargos y asesoría de envío.",
+    "Discover collector services →": "Descubrir servicios para coleccionistas →",
+    "Collector Services | Galería Coahuilteca": "Servicios para coleccionistas | Galería Coahuilteca",
     "Signature portrait": "Retrato de formato intermedio",
     "A balanced format for a portrait with presence.": "Un formato equilibrado para un retrato con presencia.",
     "Approx. 3–4 months": "Aprox. 3–4 meses",
@@ -680,7 +685,7 @@
     const walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT, {
       acceptNode(node) {
         const parent = node.parentElement;
-        if (!parent || /^(SCRIPT|STYLE|NOSCRIPT)$/.test(parent.tagName)) return NodeFilter.FILTER_REJECT;
+        if (!parent || parent.closest("[data-cro-localized]") || /^(SCRIPT|STYLE|NOSCRIPT)$/.test(parent.tagName)) return NodeFilter.FILTER_REJECT;
         return node.nodeValue.trim() ? NodeFilter.FILTER_ACCEPT : NodeFilter.FILTER_REJECT;
       }
     });
@@ -688,6 +693,7 @@
     while (walker.nextNode()) nodes.push(walker.currentNode);
     nodes.forEach(node => translateTextNode(node, language));
     document.querySelectorAll("input[placeholder], button[aria-label], a[aria-label]").forEach(element => {
+      if (element.closest("[data-cro-localized]")) return;
       if (!originalAttributes.has(element)) {
         originalAttributes.set(element, {
           placeholder: element.getAttribute("placeholder"),
@@ -742,7 +748,7 @@
     applyLanguage(language);
     document.documentElement.classList.add("gc-language-ready");
     const observer = new MutationObserver(mutations => {
-      if (!mutations.some(mutation => mutation.addedNodes.length)) return;
+      if (!mutations.some(mutation => mutation.addedNodes.length && !(mutation.target.nodeType===1 && mutation.target.closest('[data-cro-localized]')))) return;
       if (translationScheduled) return;
       translationScheduled = true;
       setTimeout(() => {

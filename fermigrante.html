@@ -84,6 +84,7 @@ footer{padding-top:34px;margin-top:50px;border-top:1px solid var(--line);font-si
   <!-- Metricool website analytics -->
   <script>function loadScript(a){var b=document.getElementsByTagName("head")[0],c=document.createElement("script");c.type="text/javascript";c.src="https://tracker.metricool.com/resources/be.js";c.onreadystatechange=c.onload=function(){beTracker.t({hash:"8f10b71a6f6f0f1c246bbb7c8d45a559"})};b.appendChild(c)}loadScript();</script>
   <link rel="stylesheet" href="/artwork-magnifier.css?v=20261018-3">
+<link rel="stylesheet" href="/catalogue-filters.css?v=1">
 </head>
 
 <body id="top">
@@ -111,7 +112,15 @@ footer{padding-top:34px;margin-top:50px;border-top:1px solid var(--line);font-si
 
 <p class="shipping-note">Shipping is shown with each work. Canvas works are carefully protected and shipped rolled, without wooden stretcher bars. Works on cotton paper are shipped carefully protected. Other destinations, stretched-canvas shipping and framed shipping are quoted individually.</p>
 
-<main class="catalogue" id="catalogue"></main>
+<section style="max-width:1320px;margin:0 auto;padding:0 24px"><div class="gc-filter-region" data-cro-localized data-art-filters><div class="gc-filters">
+<label><span data-cro-lang="es">Buscar obra</span><span data-cro-lang="en">Search artwork</span><input type="search" data-gc-filter="search" placeholder="Title or artist" data-es="Título o artista" data-en="Title or artist"></label>
+
+<label><span data-cro-lang="es">Precio (MXN)</span><span data-cro-lang="en">Price (MXN)</span><select data-gc-filter="price" aria-label="Price (MXN)" data-es="Precio (MXN)" data-en="Price (MXN)"><option value="" data-es="Todos" data-en="All">All</option><option value="low" data-es="Hasta $7,000" data-en="Up to $7,000">Up to $7,000</option><option value="mid" data-es="$7,001–$15,000" data-en="$7,001–$15,000">$7,001–$15,000</option><option value="high" data-es="Más de $15,000" data-en="Over $15,000">Over $15,000</option></select></label>
+<label><span data-cro-lang="es">Soporte</span><span data-cro-lang="en">Support</span><select data-gc-filter="format" aria-label="Support" data-es="Soporte" data-en="Support"><option value="" data-es="Todos" data-en="All">All</option><option value="paper" data-es="Papel" data-en="Paper">Paper</option><option value="canvas" data-es="Lienzo" data-en="Canvas">Canvas</option></select></label>
+<label><span data-cro-lang="es">Medidas (lado mayor)</span><span data-cro-lang="en">Size (longest side)</span><select data-gc-filter="size" aria-label="Size (longest side)" data-es="Medidas (lado mayor)" data-en="Size (longest side)"><option value="" data-es="Todas" data-en="All">All</option><option value="small" data-es="Hasta 80 cm" data-en="Up to 80 cm">Up to 80 cm</option><option value="medium" data-es="81–100 cm" data-en="81–100 cm">81–100 cm</option><option value="large" data-es="Más de 100 cm" data-en="Over 100 cm">Over 100 cm</option><option value="unknown" data-es="Consultar medidas" data-en="Dimensions on request">Dimensions on request</option></select></label>
+
+<label><span data-cro-lang="es">Orden</span><span data-cro-lang="en">Sort</span><select data-gc-filter="sort" aria-label="Sort" data-es="Orden" data-en="Sort"><option value="" data-es="Selección de galería" data-en="Gallery selection">Gallery selection</option><option value="asc" data-es="Precio ascendente" data-en="Price: low to high">Price: low to high</option><option value="desc" data-es="Precio descendente" data-en="Price: high to low">Price: high to low</option></select></label>
+</div><div class="gc-filter-bottom"><p data-gc-results role="status" aria-live="polite"></p><button type="button" data-gc-reset><span data-cro-lang="es">Limpiar filtros</span><span data-cro-lang="en">Clear filters</span></button></div><p data-gc-empty hidden><span data-cro-lang="es">No encontramos obras con esos filtros. Prueba otra selección o pide asesoría.</span><span data-cro-lang="en">No works match these filters. Try another selection or request assistance.</span></p></div></section><main class="catalogue" id="catalogue"></main>
 
 
 <section class="custom-work">
@@ -149,53 +158,9 @@ Request a custom work
 <div class="lightbox" id="lightbox" onclick="closeLightbox(event)"><button class="close" onclick="closeLightbox(event)" aria-label="Close">×</button><img id="lightboxImage" alt="Fermigrante artwork details"></div>
 
 
+<script src="/catalogue-data.js?v=1"></script>
 <script>
-
-const works = [
-  { es: 'Movimiento Rojo', en: 'Red Movement', priceMXN: 30000 },
-  { es: 'Día Soleado', en: 'Sunny Day', priceMXN: 30000 },
-  { es: 'Día Dorado', en: 'Golden Day', priceMXN: 30000 },
-  { es: 'Encuentros Esperados', en: 'Expected Meetings', priceMXN: 30000 },
-  { es: 'Cielo Turquesa Oscuro', en: 'Dark Turquoise Sky', priceMXN: 18000 },
-  { es: 'Cielo Turquesa Claro', en: 'Light Turquoise Sky', priceMXN: 18000 },
-  { es: 'Sol Naranja', en: 'Orange Sun', priceMXN: 35000 },
-  { es: 'Destinos Amarillos', en: 'Yellow Destinations', priceMXN: 15000 },
-  { es: 'Flores Tejidas', en: 'Woven Flowers', priceMXN: 15000 },
-  { es: 'Tarde Roja', en: 'Red Afternoon', priceMXN: 7000 },
-  { es: 'Rosas Corales', en: 'Coral Roses', priceMXN: 7000 },
-  { es: 'Olas', en: 'Surf', priceMXN: 7000 },
-  { es: 'Durazno', en: 'Peach', priceMXN: 7000 },
-  { es: 'Hormigas', en: 'Ants', priceMXN: 7000 },
-  { es: 'Rompiendo los Mares', en: 'Breaking Through the Seas', priceMXN: 7000 },
-  { es: 'Encuentros', en: 'Meeting', priceMXN: 7000 },
-  { es: 'Grises', en: 'Gray', priceMXN: 7000 },
-  { es: 'Cielos Claros', en: 'Clear Skies', priceMXN: 7000 },
-  { es: 'Río', en: 'River', priceMXN: 7000 },
-  { es: 'Azul', en: 'Blue', priceMXN: 7000 },
-  { es: 'Ambos Lados', en: 'Both Sides', priceMXN: 7000 },
-  { es: 'Naranja', en: 'Orange', priceMXN: 7000 },
-  { es: 'Arriba y Abajo', en: 'Up and Down', priceMXN: 7000 },
-  { es: 'Sin Fronteras', en: 'Without Borders', priceMXN: 7000 },
-  { es: 'Campo Blanco', en: 'White Field', priceMXN: 7000 },
-  { es: 'Llegando a un Jardín', en: 'Arriving at a Garden', priceMXN: 7000 },
-  { es: 'Ve por el Sol', en: 'Go for the Sun', priceMXN: 7000 },
-  { es: 'Ve por el Jardín', en: 'Go for the Garden', priceMXN: 7000 },
-  { es: 'Puesta de Sol Roja', en: 'Red Sunset', priceMXN: 7000 },
-  { es: 'Sombras Plata', en: 'Silver Shadows', priceMXN: 7000 },
-  { es: 'Encuentro', en: 'Meeting', priceMXN: 7000 },
-  { es: 'Rumbo al Sol 3', en: 'Heading to the Sun 3', priceMXN: 7000 },
-  { es: 'Tierras Rosas', en: 'Pink Lands', priceMXN: 7000 },
-  { es: 'Desierto y Mar', en: 'Desert and Sea', priceMXN: 7000 },
-  { es: 'Sol Rosa', en: 'Pink Sun', priceMXN: 7000 },
-  { es: 'Café y Campo Rosa', en: 'Coffee and Pink Fields', priceMXN: 7000 },
-  { es: 'Café con Ríos Azules', en: 'Coffee and Blue Rivers', priceMXN: 7000 },
-  { es: 'Café con Amanecer', en: 'Coffee at Sunrise', priceMXN: 7000 },
-  { es: 'Campo de Café', en: 'Coffee Field', priceMXN: 7000 },
-  { es: 'Campo de Café 2', en: 'Coffee Field 2', priceMXN: 7000 },
-  { es: 'Tazas de Café', en: 'Coffee Cups', priceMXN: 7000 },
-  { es: 'Flor de Café 2', en: 'Coffee Flower 2', priceMXN: 7000 },
-  { es: 'Flor de Café 3', en: 'Coffee Flower 3', priceMXN: 7000 }
-];
+const works = window.GC_ARTWORKS.fermigrante;
 
 const catalogue=document.getElementById('catalogue');
 const canvasSizes=[[120,100],[100,120],[100,120],[100,120],[80,80],[80,80],[120,120],[100,70],[70,80]];
@@ -221,12 +186,13 @@ const availableImageNumbers=Array.from({length:works.length+2},(_,index)=>index+
 const removedWorkTitles = new Set(['Cielo Turquesa Oscuro','Cielo Turquesa Claro','Grises','Ambos Lados','Arriba y Abajo']);
 const visibleWorks = works.map((item,index)=>({item,index})).filter(({item})=>!removedWorkTitles.has(item.es));
 visibleWorks.forEach(({item,index},visibleIndex)=>{
-  const n=availableImageNumbers[index];
+  const n=item.n;
   const file=`images/fermigrante-obra-${String(n).padStart(2,'0')}.webp`;
   const ref=`${item.es} / ${item.en}`;
   const cardNumber=String(visibleIndex+1).padStart(2,'0');
   const fig=document.createElement('figure');
   fig.className='work';
+  fig.id='obra-'+String(n).padStart(2,'0'); fig.dataset.artId=item.id;
   const ship=shippingFor(index);
   const priceHTML=`<span class="price"><strong>${artPrice(item.priceMXN)}</strong><small>Aprox. USD $${approximateUSD(item.priceMXN).toLocaleString('en-US')}</small></span>`;
   const shippingHTML=`<span class="ship">Mexico shipping · ${money(ship.mx)}</span><span class="ship">USA shipping · ${money(ship.us)}</span>`;
@@ -279,8 +245,9 @@ document.addEventListener('keydown',e=>{
 
 </script>
 
-  <script src="bilingual.js?v=20261016-5" defer></script>
-  <script src="/analytics-events.js" defer></script>
+  <script src="/catalogue-filters.js?v=1" defer></script>
+  <script src="bilingual.js?v=20261222-cro" defer></script>
+  <script src="/analytics-events.js?v=20261222-cro" defer></script>
   <script src="/artwork-magnifier.js?v=20261018-1" defer></script>
 </body>
 </html>
