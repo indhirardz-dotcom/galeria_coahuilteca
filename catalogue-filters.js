@@ -11,8 +11,8 @@
   const link=(msg)=>'https://wa.me/524152169737?text='+encodeURIComponent(msg);
   if(shop){for(const x of data){
     const card=document.createElement('article');card.className='gc-art-card';card.dataset.artId=x.id;
-    const titles=bi(x.es,x.en),size=x.diameter?'Ø '+x.diameter+' cm':x.size?x.size.join(' × ')+' cm':bi('Medidas en catálogo','Dimensions in catalogue');
-    const mediums=x.technique==='painting'?bi('Pintura','Painting'):bi('Carboncillo','Charcoal');
+    const titles=bi(x.es,x.en),size=x.diameter?'Ø '+x.diameter+' cm':x.size?x.size.join(' × ')+' cm'+(x.sizeFramed?' '+bi('(con marco)','(framed)'):''):bi('Medidas en catálogo','Dimensions in catalogue');
+    const mediums=x.mediumEs&&x.mediumEn?bi(x.mediumEs,x.mediumEn):x.technique==='painting'?bi('Pintura','Painting'):bi('Carboncillo','Charcoal');
     const format=x.format==='paper'?bi('Papel','Paper'):bi('Lienzo','Canvas');
     let p=x.status==='sold'?bi('Vendida','Sold'):x.framed?bi('Desde '+price(x.priceMXN),'From '+price(x.priceMXN)):price(x.priceMXN);
     const msgES='Hola, quisiera consultar disponibilidad y costo de envío de '+x.es+' ('+x.artist+').';

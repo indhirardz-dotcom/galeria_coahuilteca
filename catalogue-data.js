@@ -665,6 +665,26 @@ window.GC_ARTWORKS = {
       "id": "trazos-04",
       "href": "/trazos-san-miguel#trazos-04",
       "framed": null
+    },
+    {
+      "es": "Campanas de la Parroquia de San Miguel Arcángel",
+      "en": "Bells of San Miguel Arcángel Parish",
+      "priceMXN": 25000,
+      "size": [
+        140,
+        100
+      ],
+      "sizeFramed": true,
+      "image": "/images/trazos-san-miguel/campanario-frontal.webp",
+      "status": "available",
+      "format": "paper",
+      "artist": "Indhira",
+      "technique": "drawing",
+      "mediumEs": "Dibujo",
+      "mediumEn": "Drawing",
+      "id": "trazos-05",
+      "href": "/trazos-san-miguel#trazos-05",
+      "framed": 30000
     }
   ]
 };
