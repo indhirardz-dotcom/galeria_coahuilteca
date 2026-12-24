@@ -517,26 +517,24 @@ footer{
 }
 
 
-/* A quiet, artwork-first shop. Advanced controls are available on demand. */
-.hero.shop-intro{display:block;padding:46px 0 22px;gap:0}
+/* Artist-first entry points; each card leads to its own catalogue. */
+.hero.shop-intro{display:block;padding:46px 0 26px}
 .shop-intro h1{font-size:clamp(41px,5.3vw,68px);line-height:1.02}
 .shop-intro p{margin:12px 0 0;max-width:none;font-size:15px;line-height:1.5}
-#available-art{border-top:0;padding:0 0 58px}
-#available-art .shop-filter-region{padding:6px 0 20px}
-.shop-filter-row{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
-.shop-artist{display:flex;align-items:center;gap:10px;font:500 13px/1.4 Helvetica,Arial,sans-serif;color:#514a44}
-.shop-artist select{min-height:42px;background:#fffdf9;border:1px solid var(--line);border-radius:4px;padding:8px 32px 8px 12px;font:400 14px/1.4 Helvetica,Arial,sans-serif;color:#27231f;min-width:158px}
-.shop-filter-toggle{display:inline-flex;align-items:center;gap:8px;min-height:42px;padding:8px 14px;font:400 13px/1.4 Helvetica,Arial,sans-serif;color:#514a44;border:1px solid var(--line);border-radius:4px;background:transparent;cursor:pointer}
-.shop-filter-toggle:hover,.shop-filter-toggle[aria-expanded="true"]{background:#eae3da}
-.shop-toggle-icon{font-size:18px;line-height:1}
-.shop-active-count{display:inline-grid;place-items:center;min-width:21px;height:21px;border-radius:50%;background:#514a44;color:#fff;font-size:11px}
-.shop-result{margin:0 0 0 auto;color:var(--muted);font:400 13px/1.4 Helvetica,Arial,sans-serif}
-#shop-extra-filters{border:1px solid var(--line);border-radius:6px;margin-top:14px;padding:16px;background:#f9f6ef}
-#shop-extra-filters .gc-filter-bottom{justify-content:flex-end;margin-top:12px}
-.shop-collection-links{display:flex;gap:20px;flex-wrap:wrap;margin-top:24px;font-size:13px;color:var(--muted)}
-.shop-collection-links a{text-decoration:underline;text-underline-offset:4px}
-@media(max-width:700px){.hero.shop-intro{padding:35px 0 18px}.shop-intro h1{font-size:clamp(36px,9vw,48px)}.shop-filter-row{gap:9px}.shop-artist{flex:1;min-width:0}.shop-artist select{min-width:0;flex:1;width:100%}.shop-filter-toggle{padding:8px 10px}.shop-result{width:100%;margin:2px 0 0}#available-art{padding-bottom:42px}}
-@media(max-width:350px){.shop-artist>span{display:none!important}}
+.artist-portal{padding:0 0 52px;border-top:0}
+.artist-portal-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.artist-portal-card{display:flex;flex-direction:column;text-decoration:none;min-width:0;background:#fbf9f5;border:1px solid var(--line);border-radius:8px;overflow:hidden;transition:box-shadow .2s,transform .2s}
+.artist-portal-card:hover{transform:translateY(-3px);box-shadow:0 9px 26px rgba(57,45,35,.09)}
+.artist-portal-card:focus-visible{outline:2px solid #8a6553;outline-offset:4px}
+.artist-portal-image{aspect-ratio:4/3;background:#e9e3db;overflow:hidden}
+.artist-portal-image img{display:block;width:100%;height:100%;object-fit:cover;object-position:center}
+.artist-portal-card--indhira .artist-portal-image img{object-position:center 32%}
+.artist-portal-info{padding:22px;display:flex;flex-direction:column;flex:1;gap:12px}
+.artist-portal-info h2{font:400 clamp(27px,3vw,38px)/1.1 Georgia,serif;margin:0;color:#251f1b}
+.artist-portal-info p{font-size:14px;line-height:1.55;color:var(--muted);margin:0}
+.artist-portal-link{margin-top:auto;padding-top:15px;font:500 12px/1.4 Helvetica,Arial,sans-serif;text-decoration:underline;text-underline-offset:4px;color:#564b44}
+@media(max-width:850px){.artist-portal-grid{gap:14px}.artist-portal-info{padding:16px}}
+@media(max-width:700px){.hero.shop-intro{padding:34px 0 21px}.shop-intro h1{font-size:clamp(36px,9vw,48px)}.artist-portal-grid{grid-template-columns:1fr;gap:20px}.artist-portal-card:hover{transform:none}.artist-portal-info{padding:20px}.artist-portal{padding-bottom:40px}}
 
 </style>
 
@@ -595,190 +593,38 @@ footer{
      ============================== -->
 
 <section class="hero shop-intro" data-cro-localized>
-  <h1><span data-cro-lang="es">Obra original</span><span data-cro-lang="en">Original artwork</span></h1>
-  <p><span data-cro-lang="es">Pintura y dibujo de nuestros artistas · Envíos internacionales</span><span data-cro-lang="en">Painting and drawing by our artists · Worldwide shipping</span></p>
+  <h1><span data-cro-lang="es">Artistas y colecciones</span><span data-cro-lang="en">Artists &amp; collections</span></h1>
+  <p><span data-cro-lang="es">Obra original · Atención personalizada · Envíos internacionales</span><span data-cro-lang="en">Original artwork · Personal guidance · Worldwide shipping</span></p>
 </section>
 
-
-
-<section class="section" id="available-art" data-cro-localized aria-label="Artwork catalogue">
-<div class="gc-filter-region shop-filter-region" data-cro-localized data-art-filters>
-  <div class="shop-filter-row">
-    <label class="shop-artist"><span data-cro-lang="es">Artista</span><span data-cro-lang="en">Artist</span><select data-gc-filter="artist" aria-label="Artist" data-es="Artista" data-en="Artist"><option value="" data-es="Todos los artistas" data-en="All artists">All artists</option><option value="Fermigrante" data-es="Fermigrante" data-en="Fermigrante">Fermigrante</option><option value="Indhira" data-es="Indhira" data-en="Indhira">Indhira</option></select></label>
-    <button type="button" class="shop-filter-toggle" data-shop-toggle aria-expanded="false" aria-controls="shop-extra-filters">
-      <span data-cro-lang="es">Más filtros</span><span data-cro-lang="en">More filters</span> <span data-shop-active class="shop-active-count" hidden></span><span class="shop-toggle-icon" aria-hidden="true">+</span>
-    </button>
-    <p data-gc-results class="shop-result" role="status" aria-live="polite"></p>
-  </div>
-  <div id="shop-extra-filters" hidden>
-    <div class="gc-filters"><label><span data-cro-lang="es">Buscar obra</span><span data-cro-lang="en">Search artwork</span><input type="search" data-gc-filter="search" placeholder="Title or artist" data-es="Título o artista" data-en="Title or artist"></label>
-<label><span data-cro-lang="es">Técnica</span><span data-cro-lang="en">Medium</span><select data-gc-filter="technique" aria-label="Medium" data-es="Técnica" data-en="Medium"><option value="" data-es="Todas" data-en="All">All</option><option value="painting" data-es="Pintura" data-en="Painting">Painting</option><option value="drawing" data-es="Dibujo" data-en="Drawing">Drawing</option></select></label>
-<label><span data-cro-lang="es">Precio (MXN)</span><span data-cro-lang="en">Price (MXN)</span><select data-gc-filter="price" aria-label="Price (MXN)" data-es="Precio (MXN)" data-en="Price (MXN)"><option value="" data-es="Todos" data-en="All">All</option><option value="low" data-es="Hasta $7,000" data-en="Up to $7,000">Up to $7,000</option><option value="mid" data-es="$7,001–$15,000" data-en="$7,001–$15,000">$7,001–$15,000</option><option value="high" data-es="Más de $15,000" data-en="Over $15,000">Over $15,000</option></select></label>
-<label><span data-cro-lang="es">Soporte</span><span data-cro-lang="en">Support</span><select data-gc-filter="format" aria-label="Support" data-es="Soporte" data-en="Support"><option value="" data-es="Todos" data-en="All">All</option><option value="paper" data-es="Papel" data-en="Paper">Paper</option><option value="canvas" data-es="Lienzo" data-en="Canvas">Canvas</option></select></label>
-<label><span data-cro-lang="es">Medidas (lado mayor)</span><span data-cro-lang="en">Size (longest side)</span><select data-gc-filter="size" aria-label="Size (longest side)" data-es="Medidas (lado mayor)" data-en="Size (longest side)"><option value="" data-es="Todas" data-en="All">All</option><option value="small" data-es="Hasta 80 cm" data-en="Up to 31.5 in">Up to 31.5 in</option><option value="medium" data-es="81–100 cm" data-en="Over 31.5 to 39.4 in">Over 31.5 to 39.4 in</option><option value="large" data-es="Más de 100 cm" data-en="Over 39.4 in">Over 39.4 in</option><option value="unknown" data-es="Consultar medidas" data-en="Dimensions on request">Dimensions on request</option></select></label>
-<label><span data-cro-lang="es">Disponibilidad</span><span data-cro-lang="en">Availability</span><select data-gc-filter="status" aria-label="Availability" data-es="Disponibilidad" data-en="Availability"><option value="available" data-es="Disponibles" data-en="Available">Available</option><option value="" data-es="Todas" data-en="All">All</option><option value="sold" data-es="Vendidas" data-en="Sold">Sold</option></select></label>
-<label><span data-cro-lang="es">Orden</span><span data-cro-lang="en">Sort</span><select data-gc-filter="sort" aria-label="Sort" data-es="Orden" data-en="Sort"><option value="" data-es="Selección de galería" data-en="Gallery selection">Gallery selection</option><option value="asc" data-es="Precio ascendente" data-en="Price: low to high">Price: low to high</option><option value="desc" data-es="Precio descendente" data-en="Price: high to low">Price: high to low</option></select></label></div>
-    <div class="gc-filter-bottom"><button type="button" data-gc-reset><span data-cro-lang="es">Limpiar filtros</span><span data-cro-lang="en">Clear filters</span></button></div>
-  </div>
-  <p data-gc-empty hidden><span data-cro-lang="es">No encontramos obras con esos filtros. Prueba otra selección o pide asesoría.</span><span data-cro-lang="en">No works match these filters. Try another selection or request assistance.</span></p>
-</div>
-<div class="gc-art-grid" id="gc-shop-grid"></div><div class="gc-more-wrap"><button type="button" class="gc-more" data-gc-more><span data-cro-lang="es">Ver más obras</span><span data-cro-lang="en">Show more artworks</span></button></div>
-<noscript><span data-cro-lang="es">Explora los catálogos de <a href="/fermigrante">Fermigrante</a> e <a href="/trazos-san-miguel">Indhira</a>.</span><span data-cro-lang="en">Explore the <a href="/fermigrante">Fermigrante</a> and <a href="/trazos-san-miguel">Indhira</a> catalogues.</span></noscript></section>
-<!-- ==============================
-     ARTISTS
-     ============================== -->
-
-<section class="section">
-
-  <div class="section-head">
-
-    <h2>
-      Artists & collections
-    </h2>
-
-    <p>
-      Enter each artist’s catalogue or commission page
-      to explore the work in greater depth.
-    </p>
-
-  </div>
-
-
-
-  <div class="collections">
-
-
-    <!-- =========================
-         FERMIGRANTE
-         ========================= -->
-
-    <a
-      class="collection"
-      href="/fermigrante"
-      style="
-        --art:url('fermigrante-yellow.jpg');
-        --position:center center;
-      "
-    >
-
-      <div class="num">
-        01 · PAINTING
+<section class="section artist-portal" id="available-art" data-cro-localized>
+  <div class="artist-portal-grid">
+    <a class="artist-portal-card" href="/fermigrante">
+      <div class="artist-portal-image"><img src="/fermigrante-amarillo-consola.webp" alt="Obra de Fermigrante en un interior / Fermigrante artwork displayed in an interior" fetchpriority="high" decoding="async"></div>
+      <div class="artist-portal-info">
+        <h2>Fermigrante</h2>
+        <p><span data-cro-lang="es">Pintura original</span><span data-cro-lang="en">Original paintings</span></p>
+        <span class="artist-portal-link"><span data-cro-lang="es">Ver catálogo</span><span data-cro-lang="en">Explore the catalogue</span> →</span>
       </div>
-
-
-      <div>
-
-        <h3>
-          Fermigrante
-        </h3>
-
-        <p>
-          Migration, movement and collective human presence
-          through a graphic, highly recognizable pictorial language.
-        </p>
-
-      </div>
-
-
-      <div class="link">
-        View catalogue →
-      </div>
-
     </a>
-
-
-
-    <!-- =========================
-         INDHIRA
-         ========================= -->
-
-    <a
-      class="collection"
-      href="/retratos-indhira"
-      style="
-        --art:url('images/optimized/luna-retratos.webp');
-        --position:center 30%;
-      "
-    >
-
-      <div class="num">
-        02 · PORTRAIT COMMISSIONS
+    <a class="artist-portal-card artist-portal-card--indhira" href="/retratos-indhira">
+      <div class="artist-portal-image"><img src="/images/optimized/luna-retratos.webp" alt="Retrato al óleo de Indhira / Oil portrait by Indhira" decoding="async"></div>
+      <div class="artist-portal-info">
+        <h2>Indhira</h2>
+        <p><span data-cro-lang="es">Retratos por encargo · Trazos de San Miguel · Jacarandas</span><span data-cro-lang="en">Portrait commissions · Trazos de San Miguel · Jacarandas</span></p>
+        <span class="artist-portal-link"><span data-cro-lang="es">Ver colecciones</span><span data-cro-lang="en">Explore collections</span> →</span>
       </div>
-
-
-      <div>
-
-        <h3>
-          Indhira
-        </h3>
-
-        <p>
-          Original oil portraits developed through drawing,
-          layered painting and close observation.
-          Private commissions available.
-        </p>
-
-      </div>
-
-
-      <div class="link">
-        Commission a portrait →
-      </div>
-
     </a>
-
-
-
-    <!-- =========================
-         EDD
-         ========================= -->
-
-    <a
-      class="collection"
-      href="/edd"
-      style="
-        --art:url('images/edd-ajedrez-ceramico-personajes-03.jpg');
-        --position:center center;
-      "
-    >
-
-      <div class="num">
-        03 · CERAMICS
+    <a class="artist-portal-card" href="https://www.instagram.com/venus_ceramista/" target="_blank" rel="noopener noreferrer">
+      <div class="artist-portal-image"><img src="/images/venus-ceramista-editorial-20261018.jpg" alt="Cerámica artesanal de Venus / Handmade ceramic pieces by Venus" decoding="async"></div>
+      <div class="artist-portal-info">
+        <h2>Venus Ceramique</h2>
+        <p><span data-cro-lang="es">Cerámica artesanal</span><span data-cro-lang="en">Handmade ceramics</span></p>
+        <span class="artist-portal-link"><span data-cro-lang="es">Ver en Instagram</span><span data-cro-lang="en">View on Instagram</span> ↗</span>
       </div>
-
-
-      <div>
-
-        <h3>
-          Edd
-        </h3>
-
-        <p>
-          A hand-built ceramic chess set populated by small
-          character pieces, currently in development at the gallery.
-        </p>
-
-        <span class="coming">
-          Coming soon
-        </span>
-
-      </div>
-
-
-      <div class="link">
-        Preview project →
-      </div>
-
     </a>
-
-
-
   </div>
-  <div class="shop-collection-links" data-cro-localized><a href="/jacarandas"><span data-cro-lang="es">Gráfica y ediciones</span><span data-cro-lang="en">Prints and editions</span></a><a href="/collectors"><span data-cro-lang="es">Servicios para coleccionistas</span><span data-cro-lang="en">Collector services</span></a></div>
-
 </section>
-
-
 
 <!-- ==============================
      FEATURED BOOK · EDITORIAL
@@ -871,30 +717,7 @@ footer{
 <a href="#top" class="back-to-top" aria-label="Volver arriba">↑</a>
 
 
-  <script>
-(function(){
-  const toggle=document.querySelector('[data-shop-toggle]'),panel=document.getElementById('shop-extra-filters');
-  if(!toggle||!panel)return;
-  toggle.addEventListener('click',()=>{
-    const open=toggle.getAttribute('aria-expanded')==='true';
-    toggle.setAttribute('aria-expanded',String(!open));
-    panel.hidden=open;
-    toggle.querySelector('.shop-toggle-icon').textContent=open?'+':'−';
-  });
-  const active=toggle.querySelector('[data-shop-active]');
-  const count=()=>{
-    const n=[...panel.querySelectorAll('[data-gc-filter]')].filter(el=>el.value!==(el.dataset.gcFilter==='status'?'available':'')).length;
-    active.hidden=n===0;active.textContent=String(n);
-  };
-  panel.addEventListener('input',count);
-  panel.addEventListener('change',count);
-  panel.querySelector('[data-gc-reset]').addEventListener('click',()=>setTimeout(count,0));
-  count();
-})();
-</script>
-  <script src="/catalogue-data.js?v=20261222-campanario"></script>
-  <script src="/catalogue-filters.js?v=20261224-inches" defer></script>
-  <script src="bilingual.js?v=20261222-cro" defer></script>
+<script src="bilingual.js?v=20261222-cro" defer></script>
   <script src="/analytics-events.js?v=20261222-cro" defer></script>
 </body>
 
