@@ -31,7 +31,7 @@ h1{font:400 clamp(58px,8vw,104px)/.88 Georgia,serif;margin:0;letter-spacing:-.04
 .work-image img{width:100%;height:100%;object-fit:cover;object-position:center;display:block;transition:transform .3s ease}.shipping-card .work-image{aspect-ratio:1275/1650}.shipping-card .work-image img{object-fit:contain}
 .work:hover img{transform:scale(1.008)}
 .buybar{padding:16px 18px 18px;border-top:1px solid var(--line);display:grid;grid-template-columns:1fr auto;gap:14px;align-items:end}
-.ref{display:block;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#777;margin-bottom:7px}.work-name{display:block;font:400 18px/1.25 Georgia,serif;margin:0 0 9px}.work-name small{display:block;color:#777;font:400 12px/1.4 Helvetica,Arial,sans-serif;margin-top:3px}.name-es{display:block}.name-en{display:block}html[lang="es"] .name-en{display:none}html[lang="en"] .name-es{display:none}.price{display:block;margin:0 0 9px}.price strong{display:block;font-size:13px;font-weight:600}.price small{display:block;color:#777;font-size:11px;margin-top:2px}
+.ref{display:block;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#777;margin-bottom:7px}.work-name{display:block;font:400 18px/1.25 Georgia,serif;margin:0 0 9px}.work-name small{display:block;color:#777;font:400 12px/1.4 Helvetica,Arial,sans-serif;margin-top:3px}.name-es{display:block}.name-en{display:block}html[lang="es"] .name-en{display:none}html[lang="en"] .name-es{display:none}.work-size{display:block;margin:0 0 9px;font:400 13px/1.4 Helvetica,Arial,sans-serif;color:#605950}.price{display:block;margin:0 0 9px}.price strong{display:block;font-size:13px;font-weight:600}.price small{display:block;color:#777;font-size:11px;margin-top:2px}
 .ship{display:block;font-size:11px;line-height:1.55;color:#5f5a54}
 .other{display:block;font-size:10px;line-height:1.5;color:#888;margin-top:3px}
 .quote-link{text-decoration:underline;text-underline-offset:3px;cursor:pointer}
@@ -117,7 +117,7 @@ footer{padding-top:34px;margin-top:50px;border-top:1px solid var(--line);font-si
 
 <label><span data-cro-lang="es">Precio (MXN)</span><span data-cro-lang="en">Price (MXN)</span><select data-gc-filter="price" aria-label="Price (MXN)" data-es="Precio (MXN)" data-en="Price (MXN)"><option value="" data-es="Todos" data-en="All">All</option><option value="low" data-es="Hasta $7,000" data-en="Up to $7,000">Up to $7,000</option><option value="mid" data-es="$7,001–$15,000" data-en="$7,001–$15,000">$7,001–$15,000</option><option value="high" data-es="Más de $15,000" data-en="Over $15,000">Over $15,000</option></select></label>
 <label><span data-cro-lang="es">Soporte</span><span data-cro-lang="en">Support</span><select data-gc-filter="format" aria-label="Support" data-es="Soporte" data-en="Support"><option value="" data-es="Todos" data-en="All">All</option><option value="paper" data-es="Papel" data-en="Paper">Paper</option><option value="canvas" data-es="Lienzo" data-en="Canvas">Canvas</option></select></label>
-<label><span data-cro-lang="es">Medidas (lado mayor)</span><span data-cro-lang="en">Size (longest side)</span><select data-gc-filter="size" aria-label="Size (longest side)" data-es="Medidas (lado mayor)" data-en="Size (longest side)"><option value="" data-es="Todas" data-en="All">All</option><option value="small" data-es="Hasta 80 cm" data-en="Up to 80 cm">Up to 80 cm</option><option value="medium" data-es="81–100 cm" data-en="81–100 cm">81–100 cm</option><option value="large" data-es="Más de 100 cm" data-en="Over 100 cm">Over 100 cm</option><option value="unknown" data-es="Consultar medidas" data-en="Dimensions on request">Dimensions on request</option></select></label>
+<label><span data-cro-lang="es">Medidas (lado mayor)</span><span data-cro-lang="en">Size (longest side)</span><select data-gc-filter="size" aria-label="Size (longest side)" data-es="Medidas (lado mayor)" data-en="Size (longest side)"><option value="" data-es="Todas" data-en="All">All</option><option value="small" data-es="Hasta 80 cm" data-en="Up to 31.5 in">Up to 31.5 in</option><option value="medium" data-es="81–100 cm" data-en="Over 31.5 to 39.4 in">Over 31.5 to 39.4 in</option><option value="large" data-es="Más de 100 cm" data-en="Over 39.4 in">Over 39.4 in</option><option value="unknown" data-es="Consultar medidas" data-en="Dimensions on request">Dimensions on request</option></select></label>
 
 <label><span data-cro-lang="es">Orden</span><span data-cro-lang="en">Sort</span><select data-gc-filter="sort" aria-label="Sort" data-es="Orden" data-en="Sort"><option value="" data-es="Selección de galería" data-en="Gallery selection">Gallery selection</option><option value="asc" data-es="Precio ascendente" data-en="Price: low to high">Price: low to high</option><option value="desc" data-es="Precio descendente" data-en="Price: high to low">Price: high to low</option></select></label>
 </div><div class="gc-filter-bottom"><p data-gc-results role="status" aria-live="polite"></p><button type="button" data-gc-reset><span data-cro-lang="es">Limpiar filtros</span><span data-cro-lang="en">Clear filters</span></button></div><p data-gc-empty hidden><span data-cro-lang="es">No encontramos obras con esos filtros. Prueba otra selección o pide asesoría.</span><span data-cro-lang="en">No works match these filters. Try another selection or request assistance.</span></p></div></section><main class="catalogue" id="catalogue"></main>
@@ -192,6 +192,10 @@ visibleWorks.forEach((item,visibleIndex)=>{
   fig.className='work';
   fig.id='obra-'+String(n).padStart(2,'0'); fig.dataset.artId=item.id;
   const ship=shippingFor(item);
+  const toInches=n=>Math.round(n/2.54*10)/10;
+  const sizeES=item.diameter?'Ø '+item.diameter+' cm':item.size?item.size.join(' × ')+' cm':'';
+  const sizeEN=item.diameter?'Ø '+toInches(item.diameter)+' in':item.size?item.size.map(toInches).join(' × ')+' in':'';
+  const sizeHTML=sizeES?`<span class="work-size" data-cro-localized><span data-cro-lang="es">${sizeES}</span><span data-cro-lang="en">${sizeEN}</span></span>`:'';
   const priceHTML=`<span class="price"><strong>${artPrice(item.priceMXN)}</strong><small>Aprox. USD $${approximateUSD(item.priceMXN).toLocaleString('en-US')}</small></span>`;
   const shippingHTML=`<span class="ship">Mexico shipping · ${money(ship.mx)}</span><span class="ship">USA shipping · ${money(ship.us)}</span>`;
   const artworkUrl=`https://galeriacoahuilteca.com/${file}`;
@@ -199,7 +203,7 @@ visibleWorks.forEach((item,visibleIndex)=>{
   const purchaseLink=`https://wa.me/524152169737?text=${encodeURIComponent(purchaseMessage)}`;
   const quoteMessage=`Hello, I am interested in ${ref}.\n\nArtwork image:\n${artworkUrl}\n\nI would like a shipping quote to another country.`;
   const quoteLink=`https://wa.me/524152169737?text=${encodeURIComponent(quoteMessage)}`;
-  fig.innerHTML=`<button class="work-image" type="button" aria-label="View ${ref}" onclick="openLightbox('${file}')"><img src="${file}" loading="lazy" alt="${ref}, Fermigrante original artwork with dimensions and price"></button><div class="buybar"><div><span class="ref">Work ${cardNumber} · Original work</span><span class="work-name"><span class="name-es">${item.es}</span><small class="name-en">${item.en}</small></span>${priceHTML}${shippingHTML}<a class="other quote-link" href="${quoteLink}" target="_blank" rel="noopener">Other countries · Request quote</a></div><a class="buy" href="${purchaseLink}" target="_blank" rel="noopener">Purchase via WhatsApp</a></div>`;
+  fig.innerHTML=`<button class="work-image" type="button" aria-label="View ${ref}" onclick="openLightbox('${file}')"><img src="${file}" loading="lazy" alt="${ref}, Fermigrante original artwork with dimensions and price"></button><div class="buybar"><div><span class="ref">Work ${cardNumber} · Original work</span><span class="work-name"><span class="name-es">${item.es}</span><small class="name-en">${item.en}</small></span>${sizeHTML}${priceHTML}${shippingHTML}<a class="other quote-link" href="${quoteLink}" target="_blank" rel="noopener">Other countries · Request quote</a></div><a class="buy" href="${purchaseLink}" target="_blank" rel="noopener">Purchase via WhatsApp</a></div>`;
   catalogue.appendChild(fig);
 });
 
@@ -243,7 +247,7 @@ document.addEventListener('keydown',e=>{
 
 </script>
 
-  <script src="/catalogue-filters.js?v=20261222-dic" defer></script>
+  <script src="/catalogue-filters.js?v=20261224-inches" defer></script>
   <script src="bilingual.js?v=20261222-cro" defer></script>
   <script src="/analytics-events.js?v=20261222-cro" defer></script>
   <script src="/artwork-magnifier.js?v=20261018-1" defer></script>
