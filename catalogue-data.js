@@ -613,7 +613,9 @@ window.GC_ARTWORKS = {
       "technique": "drawing",
       "id": "trazos-01",
       "href": "/trazos-san-miguel#trazos-01",
-      "framed": 12000
+      "framed": 12000,
+      "mediumEs": "Carboncillo sobre papel Fabriano 100% algodón",
+      "mediumEn": "Charcoal on 100% cotton Fabriano paper"
     },
     {
       "es": "Vista de la Parroquia desde la calle Aldama",
@@ -630,7 +632,9 @@ window.GC_ARTWORKS = {
       "technique": "drawing",
       "id": "trazos-02",
       "href": "/trazos-san-miguel#trazos-02",
-      "framed": null
+      "framed": null,
+      "mediumEs": "Carboncillo sobre papel Fabriano 100% algodón",
+      "mediumEn": "Charcoal on 100% cotton Fabriano paper"
     },
     {
       "es": "Vista de la Parroquia desde Cuna de Allende",
@@ -647,7 +651,9 @@ window.GC_ARTWORKS = {
       "technique": "drawing",
       "id": "trazos-03",
       "href": "/trazos-san-miguel#trazos-03",
-      "framed": 12000
+      "framed": 12000,
+      "mediumEs": "Carboncillo sobre papel Fabriano 100% algodón",
+      "mediumEn": "Charcoal on 100% cotton Fabriano paper"
     },
     {
       "es": "Vista aérea de la Parroquia de San Miguel Arcángel",
@@ -664,7 +670,9 @@ window.GC_ARTWORKS = {
       "technique": "drawing",
       "id": "trazos-04",
       "href": "/trazos-san-miguel#trazos-04",
-      "framed": null
+      "framed": null,
+      "mediumEs": "Carboncillo sobre lienzo",
+      "mediumEn": "Charcoal on canvas"
     },
     {
       "es": "Campanas de la Parroquia de San Miguel Arcángel",
@@ -680,8 +688,8 @@ window.GC_ARTWORKS = {
       "format": "paper",
       "artist": "Indhira",
       "technique": "drawing",
-      "mediumEs": "Dibujo",
-      "mediumEn": "Drawing",
+      "mediumEs": "Dibujo sobre papel Fabriano 100% algodón",
+      "mediumEn": "Drawing on 100% cotton Fabriano paper",
       "id": "trazos-05",
       "href": "/trazos-san-miguel#trazos-05",
       "framed": 30000
