@@ -639,19 +639,19 @@ window.GC_ARTWORKS = {
     {
       "es": "Vista de la Parroquia desde Cuna de Allende",
       "en": "View of the Parish from Cuna de Allende",
-      "priceMXN": 11000,
+      "priceMXN": null,
       "size": [
         56,
         76
       ],
       "image": "/images/trazos-san-miguel/parroquia-papel-algodon-enmarcada.jpg",
-      "status": "available",
+      "status": "sold",
       "format": "paper",
       "artist": "Indhira",
       "technique": "drawing",
       "id": "trazos-03",
       "href": "/trazos-san-miguel#trazos-03",
-      "framed": 12000,
+      "framed": null,
       "mediumEs": "Carboncillo sobre papel Fabriano 100% algodón",
       "mediumEn": "Charcoal on 100% cotton Fabriano paper"
     },
