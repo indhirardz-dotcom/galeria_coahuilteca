@@ -710,6 +710,7 @@ window.GC_ARTWORKS = {
       "id": "trazos-06",
       "href": "/trazos-san-miguel#trazos-06",
       "framed": null,
+      "frameIncluded": true,
       "mediumEs": "Carboncillo sobre papel Fabriano 100% algodón",
       "mediumEn": "Charcoal on 100% cotton Fabriano paper"
     },
@@ -729,6 +730,7 @@ window.GC_ARTWORKS = {
       "id": "trazos-07",
       "href": "/trazos-san-miguel#trazos-07",
       "framed": null,
+      "frameIncluded": true,
       "mediumEs": "Carboncillo sobre papel Fabriano 100% algodón",
       "mediumEn": "Charcoal on 100% cotton Fabriano paper"
     }

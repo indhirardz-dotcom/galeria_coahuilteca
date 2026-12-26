@@ -762,3 +762,53 @@
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", start);
   else start();
 })();
+
+
+/* Single reference conversion for public MXN prices. MXN always remains the sale price. */
+(()=>{
+  const fallback={rate:1/19.851,date:'2026-12-24',source:'Banxico FIX'};
+  const key='gc-usd-reference-v1';
+  let quote=fallback;
+  try{const cached=JSON.parse(localStorage.getItem(key)||'null');if(cached&&cached.rate>0&&cached.date>=quote.date)quote=cached;}catch(_){}
+  const fmt=n=>n.toLocaleString('en-US',{minimumFractionDigits:n<10?2:0,maximumFractionDigits:n<10?2:0});
+  const amount=t=>{const m=t.match(/MXN\s*\$\s*([\d,]+(?:\.\d+)?)|\$?\s*([\d,]+(?:\.\d+)?)\s*MXN/i);return m?Number((m[1]||m[2]).replace(/,/g,'')):null;};
+  function marker(n){const el=document.createElement('span');el.className='gc-usd';el.dataset.gcUsd=n;el.setAttribute('data-cro-localized','');return el;}
+  function start(){
+    const style=document.createElement('style');style.textContent='.gc-usd{font-size:.88em;font-weight:400;color:inherit;white-space:nowrap}.price-rows strong .gc-usd,.price-main .gc-usd{display:block;margin-top:3px}.gc-usd-note{font-size:12px;color:#6d6963;margin:12px 0}.gc-usd-note [data-fx-lang="es"]{display:none}html[lang="es"] .gc-usd-note [data-fx-lang="es"]{display:inline}html[lang="es"] .gc-usd-note [data-fx-lang="en"]{display:none}';document.head.append(style);
+    const path=location.pathname;
+    /* Detail prices are updated by artwork-detail.js before this script starts. */
+    if(path.startsWith('/obra/')){
+      document.querySelectorAll('[data-dimensions]').forEach(dd=>{
+        const es=dd.querySelector('[data-detail-lang="es"]'),en=dd.querySelector('[data-detail-lang="en"]');
+        if(es&&en&&/\bcm\b/.test(es.textContent)&&/\bin\b/.test(en.textContent)&&!(/\bin\b/.test(es.textContent))){
+          const a=es.textContent,b=en.textContent;es.textContent=a+' · '+b;en.textContent=b+' · '+a;
+        }
+      });
+      document.querySelectorAll('[data-price-section] [data-price],.price-main:not([data-price])').forEach(el=>{
+        if(el.closest('[hidden]')||el.querySelector('[data-gc-usd]'))return;
+        const n=amount(el.textContent);if(n!==null)el.append(marker(n));
+      });
+    }
+    let targets=[...document.querySelectorAll('[data-gc-usd]')];if(!targets.length)return;
+    targets.forEach(el=>{el.setAttribute('data-cro-localized','');el.classList.add('gc-usd');});
+    const note=document.createElement('p');note.className='gc-usd-note';note.setAttribute('data-cro-localized','');note.innerHTML='<span data-fx-lang="es"></span><span data-fx-lang="en"></span>';
+    const host=document.querySelector('main.detail .info')||document.querySelector('main')||document.querySelector('.wrap')||document.body;
+    host.append(note);
+    function render(){
+      targets.forEach(el=>{
+        const value=Number(el.dataset.gcUsd)*quote.rate;
+        const suffix=el.dataset.gcUsdTotal!=null?' total':'';
+        if(Number.isFinite(value)){el.textContent=' ≈ US$'+fmt(value)+suffix;el.title=quote.source+' · '+quote.date;}
+      });
+      note.querySelector('[data-fx-lang="es"]').textContent='USD aproximados · '+quote.source+' · '+quote.date+'. El precio oficial se mantiene en MXN.';
+      note.querySelector('[data-fx-lang="en"]').textContent='Approximate USD · '+quote.source+' · '+quote.date+'. The official price remains in MXN.';
+    }
+    render();
+    fetch('https://api.frankfurter.dev/v2/rate/MXN/USD',{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('FX');return r.json();}).then(data=>{
+      if(Number.isFinite(data.rate)&&data.rate>0&&/^\d{4}-\d{2}-\d{2}$/.test(data.date)&&data.date>=quote.date){
+        quote={rate:data.rate,date:data.date,source:'Frankfurter'};try{localStorage.setItem(key,JSON.stringify(quote));}catch(_){}render();
+      }
+    }).catch(()=>{ /* dated last known reference remains visible */ });
+  }
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',start);else start();
+})();

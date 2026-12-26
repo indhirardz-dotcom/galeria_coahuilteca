@@ -167,7 +167,7 @@ const catalogue=document.getElementById('catalogue');
 function round500(v){ return Math.max(1000,Math.round(v/500)*500); }
 function money(v){ return '$'+v.toLocaleString('en-US')+' MXN'; }
 function artPrice(v){ return 'MXN $'+v.toLocaleString('en-US'); }
-function approximateUSD(v){ return Math.round(v*1.65/30); }
+function approximateUSD(v){ return Math.round(v/19.851); }
 function shippingFor(item){
   if(item.format==='paper') return {mx:2800,us:4000};
   const size=item.size || [80,80];
@@ -195,8 +195,8 @@ visibleWorks.forEach((item,visibleIndex)=>{
   const toInches=n=>Math.round(n/2.54*10)/10;
   const sizeES=item.diameter?'Ø '+item.diameter+' cm':item.size?item.size.join(' × ')+' cm':'';
   const sizeEN=item.diameter?'Ø '+toInches(item.diameter)+' in':item.size?item.size.map(toInches).join(' × ')+' in':'';
-  const sizeHTML=sizeES?`<span class="work-size" data-cro-localized><span data-cro-lang="es">${sizeES}</span><span data-cro-lang="en">${sizeEN}</span></span>`:'';
-  const priceHTML=`<span class="price"><strong>${artPrice(item.priceMXN)}</strong><small>Aprox. USD $${approximateUSD(item.priceMXN).toLocaleString('en-US')}</small></span>`;
+  const sizeHTML=sizeES?`<span class="work-size" data-cro-localized><span data-cro-lang="es">${sizeES} · ${sizeEN}</span><span data-cro-lang="en">${sizeEN} · ${sizeES}</span></span>`:'';
+  const priceHTML=`<span class="price"><strong>${artPrice(item.priceMXN)}</strong><small class="gc-usd" data-gc-usd="${item.priceMXN}" data-cro-localized>≈ US${approximateUSD(item.priceMXN).toLocaleString('en-US')}</small></span>`;
   const shippingHTML=`<span class="ship">Mexico shipping · ${money(ship.mx)}</span><span class="ship">USA shipping · ${money(ship.us)}</span>`;
   const artworkUrl=`https://galeriacoahuilteca.com/obra/${item.id}`;
   const purchaseMessage=`Hello, I would like to purchase ${ref} (${money(item.priceMXN)}).\n\nArtwork image:\n${artworkUrl}\n\nPlease confirm availability, final total and shipping to my destination: `;
@@ -248,7 +248,7 @@ document.addEventListener('keydown',e=>{
 </script>
 
   <script src="/catalogue-filters.js?v=20261224-inches" defer></script>
-  <script src="bilingual.js?v=20261222-cro" defer></script>
+  <script src="bilingual.js?v=20261226-fx" defer></script>
   <script src="/analytics-events.js?v=20261222-cro" defer></script>
   <script src="/artwork-magnifier.js?v=20261018-1" defer></script>
 </body>

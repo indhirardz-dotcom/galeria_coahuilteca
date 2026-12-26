@@ -557,21 +557,21 @@ footer a{
       <h3>1 participant</h3>
       <p>Private 2.5-hour session</p>
       <p class="price">$1,914 MXN per participant</p>
-      <p class="price-usd" data-mxn="1914">Approx. US$113</p>
+      <p class="price-usd"><span class="gc-usd" data-gc-usd="1914" data-cro-localized> ≈ US$96</span></p>
     </div>
 
     <div class="price-card">
       <h3>2 participants</h3>
       <p>Private group rate · 15% group discount</p>
       <p class="price">$1,627 MXN per participant</p>
-      <p class="price-usd" data-mxn="3254">Approx. US$192 total</p>
+      <p class="price-usd"><span class="gc-usd" data-gc-usd="3254" data-gc-usd-total data-cro-localized> ≈ US$164 total</span></p>
     </div>
 
     <div class="price-card">
       <h3>3 participants</h3>
       <p>15% group discount</p>
       <p class="price">$1,627 MXN per participant</p>
-      <p class="price-usd" data-mxn="4881">Approx. US$288 total</p>
+      <p class="price-usd"><span class="gc-usd" data-gc-usd="4881" data-gc-usd-total data-cro-localized> ≈ US$246 total</span></p>
     </div>
 
     <div class="price-card">
@@ -579,7 +579,7 @@ footer a{
       <p>Best group rate · 25% group discount</p>
       <p class="price">$1,436 MXN per participant</p>
       <p class="price">$5,744 MXN total</p>
-      <p class="price-usd" data-mxn="5744">Approx. US$339 total</p>
+      <p class="price-usd"><span class="gc-usd" data-gc-usd="5744" data-gc-usd-total data-cro-localized> ≈ US$289 total</span></p>
     </div>
   </div>
 
@@ -784,28 +784,6 @@ footer a{
 <a href="#top" class="back-to-top">↑</a>
 
 <script>
-  const updateUsdPrices = async () => {
-    try {
-      const response = await fetch('https://api.frankfurter.dev/v2/rate/MXN/USD');
-      if (!response.ok) throw new Error('Exchange rate unavailable');
-
-      const data = await response.json();
-      document.querySelectorAll('[data-mxn]').forEach((element) => {
-        const usd = Math.round(Number(element.dataset.mxn) * data.rate);
-        const suffix = element.textContent.toLowerCase().includes('total') ? ' total' : '';
-        element.textContent = `Approx. US$${usd.toLocaleString('en-US')}${suffix}`;
-      });
-
-      const rateDate = document.getElementById('exchange-rate-date');
-      if (rateDate && data.date) {
-        rateDate.textContent = ` Exchange rate updated ${data.date}.`;
-      }
-    } catch (error) {
-      console.warn('Daily USD conversion could not be refreshed.', error);
-    }
-  };
-
-  updateUsdPrices();
 
   document.querySelectorAll('.rotator').forEach((rotator) => {
     const images = Array.from(rotator.querySelectorAll('img'));
@@ -859,7 +837,7 @@ footer a{
   });
 </script>
 
-  <script src="bilingual.js?v=20261222-cro" defer></script>
+  <script src="bilingual.js?v=20261226-fx" defer></script>
   <script src="/analytics-events.js?v=20261222-cro" defer></script>
 </body>
 </html>
