@@ -110,6 +110,11 @@
       "source": "/trazos-san-miguel.html",
       "destination": "/trazos-san-miguel",
       "permanent": true
+    },
+    {
+      "source": "/obra/trazos-02",
+      "destination": "/trazos-san-miguel",
+      "permanent": false
     }
   ]
 }

@@ -618,25 +618,6 @@ window.GC_ARTWORKS = {
       "mediumEn": "Charcoal on 100% cotton Fabriano paper"
     },
     {
-      "es": "Vista de la Parroquia desde la calle Aldama",
-      "en": "View of the Parish from Aldama Street",
-      "priceMXN": null,
-      "size": [
-        56,
-        76
-      ],
-      "image": "/images/trazos-san-miguel/cupula-turquesa.webp",
-      "status": "sold",
-      "format": "paper",
-      "artist": "Indhira",
-      "technique": "drawing",
-      "id": "trazos-02",
-      "href": "/trazos-san-miguel#trazos-02",
-      "framed": null,
-      "mediumEs": "Carboncillo sobre papel Fabriano 100% algodón",
-      "mediumEn": "Charcoal on 100% cotton Fabriano paper"
-    },
-    {
       "es": "Vista de la Parroquia desde Cuna de Allende",
       "en": "View of the Parish from Cuna de Allende",
       "priceMXN": null,
@@ -695,8 +676,8 @@ window.GC_ARTWORKS = {
       "framed": 30000
     },
     {
-      "es": "Parroquia de San Miguel Arcángel en contrapicado",
-      "en": "San Miguel Arcángel Parish from below",
+      "es": "Estudio de parroquia una tarde de tormenta",
+      "en": "Study of the Parish on a Stormy Afternoon",
       "priceMXN": 12000,
       "size": [
         50,
