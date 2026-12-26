@@ -15,7 +15,7 @@ window.GC_ARTWORKS = {
         100
       ],
       "excluded": false,
-      "image": "/images/fermigrante-obra-02.webp",
+      "image": "/images/fermigrante-obra-02-foto.webp",
       "href": "/fermigrante#obra-02",
       "status": "available"
     },
@@ -25,7 +25,7 @@ window.GC_ARTWORKS = {
       "artist": "Fermigrante",
       "technique": "painting",
       "excluded": false,
-      "image": "/images/fermigrante-obra-47.webp",
+      "image": "/images/fermigrante-obra-47-foto.webp",
       "href": "/fermigrante#obra-47",
       "status": "available",
       "es": "Desierto Ocre",
@@ -43,7 +43,7 @@ window.GC_ARTWORKS = {
       "artist": "Fermigrante",
       "technique": "painting",
       "excluded": false,
-      "image": "/images/fermigrante-obra-48.webp",
+      "image": "/images/fermigrante-obra-48-foto.webp",
       "href": "/fermigrante#obra-48",
       "status": "available",
       "es": "Soleado",
@@ -70,7 +70,7 @@ window.GC_ARTWORKS = {
         120
       ],
       "excluded": false,
-      "image": "/images/fermigrante-obra-05.webp",
+      "image": "/images/fermigrante-obra-05-foto.webp",
       "href": "/fermigrante#obra-05",
       "status": "available"
     },
@@ -88,7 +88,7 @@ window.GC_ARTWORKS = {
         70
       ],
       "excluded": false,
-      "image": "/images/fermigrante-obra-09.webp",
+      "image": "/images/fermigrante-obra-09-foto.webp",
       "href": "/fermigrante#obra-09",
       "status": "available"
     },
@@ -98,7 +98,7 @@ window.GC_ARTWORKS = {
       "artist": "Fermigrante",
       "technique": "painting",
       "excluded": false,
-      "image": "/images/fermigrante-obra-49.webp",
+      "image": "/images/fermigrante-obra-49-foto.webp",
       "href": "/fermigrante#obra-49",
       "status": "available",
       "es": "Café 1",
@@ -116,7 +116,7 @@ window.GC_ARTWORKS = {
       "artist": "Fermigrante",
       "technique": "painting",
       "excluded": false,
-      "image": "/images/fermigrante-obra-50.webp",
+      "image": "/images/fermigrante-obra-50-foto.webp",
       "href": "/fermigrante#obra-50",
       "status": "available",
       "es": "Café 2",
@@ -134,7 +134,7 @@ window.GC_ARTWORKS = {
       "artist": "Fermigrante",
       "technique": "painting",
       "excluded": false,
-      "image": "/images/fermigrante-obra-51.webp",
+      "image": "/images/fermigrante-obra-51-foto.webp",
       "href": "/fermigrante#obra-51",
       "status": "available",
       "es": "Café 3",
@@ -152,7 +152,7 @@ window.GC_ARTWORKS = {
       "artist": "Fermigrante",
       "technique": "painting",
       "excluded": false,
-      "image": "/images/fermigrante-obra-52.webp",
+      "image": "/images/fermigrante-obra-52-foto.webp",
       "href": "/fermigrante#obra-52",
       "status": "available",
       "es": "Café 4",
@@ -170,7 +170,7 @@ window.GC_ARTWORKS = {
       "artist": "Fermigrante",
       "technique": "painting",
       "excluded": false,
-      "image": "/images/fermigrante-obra-53.webp",
+      "image": "/images/fermigrante-obra-53-foto.webp",
       "href": "/fermigrante#obra-53",
       "status": "available",
       "es": "Café 5",
@@ -188,7 +188,7 @@ window.GC_ARTWORKS = {
       "artist": "Fermigrante",
       "technique": "painting",
       "excluded": false,
-      "image": "/images/fermigrante-obra-54.webp",
+      "image": "/images/fermigrante-obra-54-foto.webp",
       "href": "/fermigrante#obra-54",
       "status": "available",
       "es": "Café 6",
@@ -206,7 +206,7 @@ window.GC_ARTWORKS = {
       "artist": "Fermigrante",
       "technique": "painting",
       "excluded": false,
-      "image": "/images/fermigrante-obra-55.webp",
+      "image": "/images/fermigrante-obra-55-foto.webp",
       "href": "/fermigrante#obra-55",
       "status": "available",
       "es": "Café 7",
@@ -224,7 +224,7 @@ window.GC_ARTWORKS = {
       "artist": "Fermigrante",
       "technique": "painting",
       "excluded": false,
-      "image": "/images/fermigrante-obra-56.webp",
+      "image": "/images/fermigrante-obra-56-foto.webp",
       "href": "/fermigrante#obra-56",
       "status": "available",
       "es": "Café 8",
@@ -242,7 +242,7 @@ window.GC_ARTWORKS = {
       "artist": "Fermigrante",
       "technique": "painting",
       "excluded": false,
-      "image": "/images/fermigrante-obra-57.webp",
+      "image": "/images/fermigrante-obra-57-foto.webp",
       "href": "/fermigrante#obra-57",
       "status": "available",
       "es": "Café 9",
@@ -268,7 +268,7 @@ window.GC_ARTWORKS = {
         76
       ],
       "excluded": false,
-      "image": "/images/fermigrante-obra-42.webp",
+      "image": "/images/fermigrante-obra-42-foto.webp",
       "href": "/fermigrante#obra-42",
       "status": "available"
     },
@@ -286,7 +286,7 @@ window.GC_ARTWORKS = {
         76
       ],
       "excluded": false,
-      "image": "/images/fermigrante-obra-43.webp",
+      "image": "/images/fermigrante-obra-43-foto.webp",
       "href": "/fermigrante#obra-43",
       "status": "available"
     },
@@ -304,7 +304,7 @@ window.GC_ARTWORKS = {
         76
       ],
       "excluded": false,
-      "image": "/images/fermigrante-obra-40.webp",
+      "image": "/images/fermigrante-obra-40-foto.webp",
       "href": "/fermigrante#obra-40",
       "status": "available"
     },
@@ -322,7 +322,7 @@ window.GC_ARTWORKS = {
         76
       ],
       "excluded": false,
-      "image": "/images/fermigrante-obra-41.webp",
+      "image": "/images/fermigrante-obra-41-foto.webp",
       "href": "/fermigrante#obra-41",
       "status": "available"
     },
@@ -340,7 +340,7 @@ window.GC_ARTWORKS = {
         76
       ],
       "excluded": false,
-      "image": "/images/fermigrante-obra-44.webp",
+      "image": "/images/fermigrante-obra-44-foto.webp",
       "href": "/fermigrante#obra-44",
       "status": "available"
     },
@@ -358,7 +358,7 @@ window.GC_ARTWORKS = {
         76
       ],
       "excluded": false,
-      "image": "/images/fermigrante-obra-23.webp",
+      "image": "/images/fermigrante-obra-23-foto.webp",
       "href": "/fermigrante#obra-23",
       "status": "available"
     },
@@ -376,7 +376,7 @@ window.GC_ARTWORKS = {
         76
       ],
       "excluded": false,
-      "image": "/images/fermigrante-obra-32.webp",
+      "image": "/images/fermigrante-obra-32-foto.webp",
       "href": "/fermigrante#obra-32",
       "status": "available"
     },
@@ -386,7 +386,7 @@ window.GC_ARTWORKS = {
       "artist": "Fermigrante",
       "technique": "painting",
       "excluded": false,
-      "image": "/images/fermigrante-obra-58.webp",
+      "image": "/images/fermigrante-obra-58-foto.webp",
       "href": "/fermigrante#obra-58",
       "status": "available",
       "es": "Campo Turquesa",
@@ -412,7 +412,7 @@ window.GC_ARTWORKS = {
         76
       ],
       "excluded": false,
-      "image": "/images/fermigrante-obra-16.webp",
+      "image": "/images/fermigrante-obra-16-foto.webp",
       "href": "/fermigrante#obra-16",
       "status": "available"
     },
@@ -430,7 +430,7 @@ window.GC_ARTWORKS = {
         76
       ],
       "excluded": false,
-      "image": "/images/fermigrante-obra-25.webp",
+      "image": "/images/fermigrante-obra-25-foto.webp",
       "href": "/fermigrante#obra-25",
       "status": "available"
     },
@@ -448,7 +448,7 @@ window.GC_ARTWORKS = {
         76
       ],
       "excluded": false,
-      "image": "/images/fermigrante-obra-11.webp",
+      "image": "/images/fermigrante-obra-11-foto.webp",
       "href": "/fermigrante#obra-11",
       "status": "available"
     },
@@ -466,7 +466,7 @@ window.GC_ARTWORKS = {
         76
       ],
       "excluded": false,
-      "image": "/images/fermigrante-obra-31.webp",
+      "image": "/images/fermigrante-obra-31-foto.webp",
       "href": "/fermigrante#obra-31",
       "status": "available"
     },
@@ -484,7 +484,7 @@ window.GC_ARTWORKS = {
         76
       ],
       "excluded": false,
-      "image": "/images/fermigrante-obra-13.webp",
+      "image": "/images/fermigrante-obra-13-foto.webp",
       "href": "/fermigrante#obra-13",
       "status": "available"
     },
@@ -502,7 +502,7 @@ window.GC_ARTWORKS = {
         76
       ],
       "excluded": false,
-      "image": "/images/fermigrante-obra-27.webp",
+      "image": "/images/fermigrante-obra-27-foto.webp",
       "href": "/fermigrante#obra-27",
       "status": "available"
     },
@@ -520,7 +520,7 @@ window.GC_ARTWORKS = {
         76
       ],
       "excluded": false,
-      "image": "/images/fermigrante-obra-21.webp",
+      "image": "/images/fermigrante-obra-21-foto.webp",
       "href": "/fermigrante#obra-21",
       "status": "available"
     },
@@ -538,7 +538,7 @@ window.GC_ARTWORKS = {
         76
       ],
       "excluded": false,
-      "image": "/images/fermigrante-obra-29.webp",
+      "image": "/images/fermigrante-obra-29-foto.webp",
       "href": "/fermigrante#obra-29",
       "status": "available"
     },
@@ -556,7 +556,7 @@ window.GC_ARTWORKS = {
         76
       ],
       "excluded": false,
-      "image": "/images/fermigrante-obra-38.webp",
+      "image": "/images/fermigrante-obra-38-foto.webp",
       "href": "/fermigrante#obra-38",
       "status": "available"
     },
@@ -574,7 +574,7 @@ window.GC_ARTWORKS = {
         76
       ],
       "excluded": false,
-      "image": "/images/fermigrante-obra-37.webp",
+      "image": "/images/fermigrante-obra-37-foto.webp",
       "href": "/fermigrante#obra-37",
       "status": "available"
     },
@@ -592,7 +592,7 @@ window.GC_ARTWORKS = {
         80
       ],
       "excluded": false,
-      "image": "/images/fermigrante-obra-10.webp",
+      "image": "/images/fermigrante-obra-10-foto.webp",
       "href": "/fermigrante#obra-10",
       "status": "available"
     }
@@ -614,25 +614,6 @@ window.GC_ARTWORKS = {
       "id": "trazos-01",
       "href": "/trazos-san-miguel#trazos-01",
       "framed": 12000,
-      "mediumEs": "Carboncillo sobre papel Fabriano 100% algodón",
-      "mediumEn": "Charcoal on 100% cotton Fabriano paper"
-    },
-    {
-      "es": "Vista de la Parroquia desde Cuna de Allende",
-      "en": "View of the Parish from Cuna de Allende",
-      "priceMXN": null,
-      "size": [
-        56,
-        76
-      ],
-      "image": "/images/trazos-san-miguel/parroquia-papel-algodon-enmarcada.jpg",
-      "status": "sold",
-      "format": "paper",
-      "artist": "Indhira",
-      "technique": "drawing",
-      "id": "trazos-03",
-      "href": "/trazos-san-miguel#trazos-03",
-      "framed": null,
       "mediumEs": "Carboncillo sobre papel Fabriano 100% algodón",
       "mediumEn": "Charcoal on 100% cotton Fabriano paper"
     },
@@ -678,7 +659,7 @@ window.GC_ARTWORKS = {
     {
       "es": "Estudio de parroquia una tarde de tormenta",
       "en": "Study of the Parish on a Stormy Afternoon",
-      "priceMXN": 12000,
+      "priceMXN": 11000,
       "size": [
         50,
         67
@@ -690,15 +671,14 @@ window.GC_ARTWORKS = {
       "technique": "drawing",
       "id": "trazos-06",
       "href": "/trazos-san-miguel#trazos-06",
-      "framed": null,
-      "frameIncluded": true,
+      "framed": 12000,
       "mediumEs": "Carboncillo sobre papel Fabriano 100% algodón",
       "mediumEn": "Charcoal on 100% cotton Fabriano paper"
     },
     {
       "es": "Torre y cúpula de la Parroquia de San Miguel Arcángel",
       "en": "Tower and dome of San Miguel Arcángel Parish",
-      "priceMXN": 12000,
+      "priceMXN": 11000,
       "size": [
         50,
         67
@@ -710,8 +690,7 @@ window.GC_ARTWORKS = {
       "technique": "drawing",
       "id": "trazos-07",
       "href": "/trazos-san-miguel#trazos-07",
-      "framed": null,
-      "frameIncluded": true,
+      "framed": 12000,
       "mediumEs": "Carboncillo sobre papel Fabriano 100% algodón",
       "mediumEn": "Charcoal on 100% cotton Fabriano paper"
     }

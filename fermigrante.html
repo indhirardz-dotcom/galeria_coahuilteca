@@ -158,7 +158,7 @@ Request a custom work
 <div class="lightbox" id="lightbox" onclick="closeLightbox(event)"><button class="close" onclick="closeLightbox(event)" aria-label="Close">×</button><img id="lightboxImage" alt="Fermigrante artwork details"></div>
 
 
-<script src="/catalogue-data.js?v=20261222-dic"></script>
+<script src="/catalogue-data.js?v=20261226-correcciones"></script>
 <script>
 const works = window.GC_ARTWORKS.fermigrante;
 
@@ -199,11 +199,13 @@ visibleWorks.forEach((item,visibleIndex)=>{
   const priceHTML=`<span class="price"><strong>${artPrice(item.priceMXN)}</strong><small class="gc-usd" data-gc-usd="${item.priceMXN}" data-cro-localized>≈ US${approximateUSD(item.priceMXN).toLocaleString('en-US')}</small></span>`;
   const shippingHTML=`<span class="ship">Mexico shipping · ${money(ship.mx)}</span><span class="ship">USA shipping · ${money(ship.us)}</span>`;
   const artworkUrl=`https://galeriacoahuilteca.com/obra/${item.id}`;
-  const purchaseMessage=`Hello, I would like to purchase ${ref} (${money(item.priceMXN)}).\n\nArtwork image:\n${artworkUrl}\n\nPlease confirm availability, final total and shipping to my destination: `;
+  const purchaseMessage=`Hello, I would like to purchase ${ref} (${money(item.priceMXN)}).\n\nArtwork details:\n${artworkUrl}\n\nPlease confirm availability, final total and shipping to my destination: `;
   const purchaseLink=`https://wa.me/524152169737?text=${encodeURIComponent(purchaseMessage)}`;
-  const quoteMessage=`Hello, I am interested in ${ref}.\n\nArtwork image:\n${artworkUrl}\n\nI would like a shipping quote to another country.`;
+  const quoteMessage=`Hello, I am interested in ${ref}.\n\nArtwork details:\n${artworkUrl}\n\nI would like a shipping quote to another country.`;
   const quoteLink=`https://wa.me/524152169737?text=${encodeURIComponent(quoteMessage)}`;
-  fig.innerHTML=`<a class="work-image" data-art-select="${item.id}" href="/obra/${item.id}" aria-label="View ${ref}"><img src="${file}" loading="lazy" alt="${ref}, Fermigrante original artwork with dimensions and price"></a><div class="buybar"><div><span class="ref">Work ${cardNumber} · Original work</span><span class="work-name"><span class="name-es">${item.es}</span><small class="name-en">${item.en}</small></span>${sizeHTML}${priceHTML}<a class="detail-page-link" data-art-select="${item.id}" data-cro-localized href="/obra/${item.id}"><span data-cro-lang="es">Ver detalles</span><span data-cro-lang="en">View details</span> →</a>${shippingHTML}<a class="other quote-link" href="${quoteLink}" target="_blank" rel="noopener">Other countries · Request quote</a></div><a class="buy" href="${purchaseLink}" target="_blank" rel="noopener">Purchase via WhatsApp</a></div>`;
+  const purchaseLinkEs=`https://wa.me/524152169737?text=${encodeURIComponent(`Hola, quiero adquirir ${item.es} (${money(item.priceMXN)}).\n\nFicha de la obra:\n${artworkUrl}\n\n¿Podrían confirmar disponibilidad, importe final y envío a mi destino?`)}`;
+  const quoteLinkEs=`https://wa.me/524152169737?text=${encodeURIComponent(`Hola, me interesa ${item.es}.\n\nFicha de la obra:\n${artworkUrl}\n\nQuisiera cotizar el envío a otro país.`)}`;
+  fig.innerHTML=`<a class="work-image" data-art-select="${item.id}" href="/obra/${item.id}" aria-label="View ${ref}"><img src="${file}" loading="lazy" alt="${ref}, Fermigrante original artwork with dimensions and price"></a><div class="buybar"><div><span class="ref">Work ${cardNumber} · Original work</span><span class="work-name"><span class="name-es">${item.es}</span><small class="name-en">${item.en}</small></span>${sizeHTML}${priceHTML}<a class="detail-page-link" data-art-select="${item.id}" data-cro-localized href="/obra/${item.id}"><span data-cro-lang="es">Ver detalles</span><span data-cro-lang="en">View details</span> →</a>${shippingHTML}<a class="other quote-link" href="${quoteLink}" data-href-en="${quoteLink}" data-href-es="${quoteLinkEs}" target="_blank" rel="noopener">Other countries · Request quote</a></div><a class="buy" href="${purchaseLink}" data-href-en="${purchaseLink}" data-href-es="${purchaseLinkEs}" target="_blank" rel="noopener">Purchase via WhatsApp</a></div>`;
   catalogue.appendChild(fig);
 });
 
@@ -218,8 +220,10 @@ Preferred colors:
 Destination:`;
 
 
-document.getElementById('customWorkButton').href=
-`https://wa.me/524152169737?text=${encodeURIComponent(customMessage)}`;
+const customButton=document.getElementById('customWorkButton');
+customButton.href=`https://wa.me/524152169737?text=${encodeURIComponent(customMessage)}`;
+customButton.dataset.hrefEn=customButton.href;
+customButton.dataset.hrefEs=`https://wa.me/524152169737?text=${encodeURIComponent('Hola, quisiera encargar una obra personalizada de Fermigrante.\n\nMedidas aproximadas:\n\nColores preferidos:\n\nDestino de envío:')}`;
 
 
 function openLightbox(src){
