@@ -693,6 +693,44 @@ window.GC_ARTWORKS = {
       "id": "trazos-05",
       "href": "/trazos-san-miguel#trazos-05",
       "framed": 30000
+    },
+    {
+      "es": "Parroquia de San Miguel Arcángel en contrapicado",
+      "en": "San Miguel Arcángel Parish from below",
+      "priceMXN": 12000,
+      "size": [
+        50,
+        67
+      ],
+      "image": "/images/trazos-san-miguel/parroquia-contrapicado-borgona.webp",
+      "status": "available",
+      "format": "paper",
+      "artist": "Indhira",
+      "technique": "drawing",
+      "id": "trazos-06",
+      "href": "/trazos-san-miguel#trazos-06",
+      "framed": null,
+      "mediumEs": "Carboncillo sobre papel Fabriano 100% algodón",
+      "mediumEn": "Charcoal on 100% cotton Fabriano paper"
+    },
+    {
+      "es": "Torre y cúpula de la Parroquia de San Miguel Arcángel",
+      "en": "Tower and dome of San Miguel Arcángel Parish",
+      "priceMXN": 12000,
+      "size": [
+        50,
+        67
+      ],
+      "image": "/images/trazos-san-miguel/parroquia-torre-cupula-olivo.webp",
+      "status": "available",
+      "format": "paper",
+      "artist": "Indhira",
+      "technique": "drawing",
+      "id": "trazos-07",
+      "href": "/trazos-san-miguel#trazos-07",
+      "framed": null,
+      "mediumEs": "Carboncillo sobre papel Fabriano 100% algodón",
+      "mediumEn": "Charcoal on 100% cotton Fabriano paper"
     }
   ]
 };
