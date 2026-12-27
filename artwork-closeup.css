@@ -2,7 +2,7 @@
 .crop-parroquia{--crop-left:-43.75%;--crop-top:-53.333333%}
 .crop-torre{--crop-left:-19.791667%;--crop-top:-63.333333%}
 .gc-closeup{display:block;position:relative;overflow:hidden;aspect-ratio:4/5;flex:none;margin-inline:auto;background:#eee9e1}
-.gc-closeup>img{position:absolute!important;display:block!important;inset:auto!important;left:var(--crop-left)!important;top:var(--crop-top)!important;width:160%!important;height:auto!important;max-width:none!important;max-height:none!important;min-height:0!important;object-fit:initial!important;transform:none!important}
+.gc-closeup>img{position:absolute!important;display:block!important;inset:auto!important;left:var(--crop-left)!important;top:var(--crop-top)!important;width:var(--crop-width,160%)!important;height:auto!important;max-width:none!important;max-height:none!important;min-height:0!important;object-fit:initial!important;transform:none!important}
 .work-figure.gc-closeup-slide .detail-photo-link{display:flex;align-items:center;justify-content:center;height:480px}
 .work-figure.gc-closeup-slide .gc-closeup{width:min(100%,384px)}
 @media(max-width:800px){.work-figure.gc-closeup-slide .detail-photo-link{height:420px}.work-figure.gc-closeup-slide .gc-closeup{width:min(100%,336px)}}
@@ -13,3 +13,5 @@
 #image-dialog .gc-closeup{width:min(87vw,67.2vh,960px)}
 
 [data-crop-main]:not(.gc-closeup),[data-crop-dialog]:not(.gc-closeup){display:block}
+
+.crop-canvas{--crop-width:149.833333%;--crop-left:-21.666667%;--crop-top:-80%}

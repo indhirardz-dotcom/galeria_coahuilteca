@@ -733,6 +733,25 @@ window.GC_ARTWORKS = {
       "framed": null,
       "mediumEs": "Carboncillo sobre papel Fabriano 100% algodón",
       "mediumEn": "Charcoal on 100% cotton Fabriano paper"
+    },
+    {
+      "es": "Parroquia de San Miguel Arcángel: vista de la cúpula",
+      "en": "San Miguel Arcángel Parish: View of the Dome",
+      "priceMXN": 15000,
+      "size": [
+        80,
+        100
+      ],
+      "image": "/images/trazos-san-miguel/parroquia-cupula-lienzo-montaje.webp",
+      "status": "available",
+      "format": "canvas",
+      "artist": "Indhira",
+      "technique": "drawing",
+      "id": "trazos-10",
+      "href": "/trazos-san-miguel#trazos-10",
+      "framed": null,
+      "mediumEs": "Carboncillo sobre lienzo",
+      "mediumEn": "Charcoal on canvas"
     }
   ]
 };
