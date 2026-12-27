@@ -693,6 +693,46 @@ window.GC_ARTWORKS = {
       "framed": 12000,
       "mediumEs": "Carboncillo sobre papel Fabriano 100% algodón",
       "mediumEn": "Charcoal on 100% cotton Fabriano paper"
+    },
+    {
+      "es": "Estudio de la Parroquia de San Miguel Arcángel",
+      "en": "Study of San Miguel Arcángel Parish",
+      "priceMXN": 6500,
+      "size": [
+        35,
+        50
+      ],
+      "sizeApproximate": true,
+      "image": "/images/trazos-san-miguel/parroquia-estudio-azul-petroleo.webp",
+      "status": "available",
+      "format": "paper",
+      "artist": "Indhira",
+      "technique": "drawing",
+      "id": "trazos-08",
+      "href": "/trazos-san-miguel#trazos-08",
+      "framed": null,
+      "mediumEs": "Carboncillo sobre papel Fabriano 100% algodón",
+      "mediumEn": "Charcoal on 100% cotton Fabriano paper"
+    },
+    {
+      "es": "Torre Latinoamericana, Ciudad de México",
+      "en": "Torre Latinoamericana, Mexico City",
+      "priceMXN": 6500,
+      "size": [
+        32,
+        50
+      ],
+      "sizeApproximate": true,
+      "image": "/images/trazos-san-miguel/torre-latinoamericana-azul-petroleo.webp",
+      "status": "available",
+      "format": "paper",
+      "artist": "Indhira",
+      "technique": "drawing",
+      "id": "trazos-09",
+      "href": "/trazos-san-miguel#trazos-09",
+      "framed": null,
+      "mediumEs": "Carboncillo sobre papel Fabriano 100% algodón",
+      "mediumEn": "Charcoal on 100% cotton Fabriano paper"
     }
   ]
 };
