@@ -1,6 +1,11 @@
 (function () {
   const STORAGE_KEY = "gc-language";
   const dictionary = {
+    "Trazos de México | Original Artwork | Galería Coahuilteca": "Trazos de México | Obra original | Galería Coahuilteca",
+    "Explore Trazos de México": "Ver Trazos de México",
+    "Explore Jacarandas, Trazos de México or request a private oil portrait commission.": "Explora Jacarandas, Trazos de México o solicita un retrato privado al óleo.",
+    "Original drawings and paintings inspired by the architecture and streets of Mexico, from San Miguel de Allende to Mexico City.": "Dibujos y pinturas originales inspirados en la arquitectura y las calles de México, desde San Miguel de Allende hasta la Ciudad de México.",
+    "Original artwork by Indhira inspired by Mexico’s architecture and streets, beginning in San Miguel de Allende and extending to Mexico City.": "Obra original de Indhira inspirada en la arquitectura y las calles de México, desde San Miguel de Allende hasta la Ciudad de México.",
     "Collectors": "Coleccionistas",
     "Collector services": "Servicios para coleccionistas",
     "Personal artwork selection, private visits, commissions and shipping assistance.": "Selección personalizada de obra, visitas privadas, encargos y asesoría de envío.",

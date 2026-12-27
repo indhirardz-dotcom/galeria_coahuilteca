@@ -3,14 +3,14 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Trazos de San Miguel | Original Artwork | Galería Coahuilteca</title>
-<meta name="description" content="Original charcoal drawings inspired by San Miguel de Allende: its parish, rooftops and streets. View artwork details and prices at Galería Coahuilteca.">
+<title>Trazos de México | Original Artwork | Galería Coahuilteca</title>
+<meta name="description" content="Trazos de México by Indhira: original charcoal drawings and paintings inspired by Mexican architecture, from San Miguel de Allende to Mexico City. View artworks and prices.">
 <link rel="canonical" href="https://galeriacoahuilteca.com/trazos-san-miguel">
 <meta name="robots" content="index,follow,max-image-preview:large">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Galería Coahuilteca">
-<meta property="og:title" content="Trazos de San Miguel | Galería Coahuilteca">
-<meta property="og:description" content="Original drawings and paintings inspired by San Miguel de Allende.">
+<meta property="og:title" content="Trazos de México | Galería Coahuilteca">
+<meta property="og:description" content="Original drawings and paintings by Indhira inspired by the architecture and streets of Mexico, from San Miguel de Allende to Mexico City.">
 <meta property="og:url" content="https://galeriacoahuilteca.com/trazos-san-miguel">
 <meta property="og:image" content="https://galeriacoahuilteca.com/images/trazos-san-miguel/parroquia-fucsia-recibidor.webp?v=20261018-1">
 <style>
@@ -33,7 +33,7 @@ h1{margin:0;font:400 clamp(56px,8vw,100px)/.92 Georgia,"Times New Roman",serif;l
 .toolbar a,.toolbar span{font-size:11px;letter-spacing:.13em;text-transform:uppercase}
 .toolbar a{text-decoration:none;border-bottom:1px solid #999;padding-bottom:3px}
 .toolbar span{color:#77716a}
-.works{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:46px 24px;padding:34px 0 72px}
+.collection-heading{margin:28px 0 0;font:400 clamp(27px,4vw,40px)/1.12 Georgia,"Times New Roman",serif}.collection-heading-next{margin:0;border-top:1px solid var(--line);padding-top:28px}.works{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:46px 24px;padding:34px 0 72px}
 .work{min-width:0;position:relative}
 .work-figure{display:flex;align-items:center;justify-content:center;margin:0;min-height:480px;background:#eee9e1;border:1px solid var(--line);overflow:hidden}
 .work-figure img{display:block;width:100%;height:480px;object-fit:contain}.work-figure.work-detail img{object-fit:cover}
@@ -89,11 +89,12 @@ footer{display:flex;justify-content:space-between;gap:20px;margin-top:45px;paddi
 </header>
 <main>
 <section class="hero" aria-labelledby="page-title">
-  <div><p class="kicker">Original drawings and paintings · San Miguel de Allende</p><h1 id="page-title">Trazos de San Miguel</h1></div>
-  <div><p class="hero-copy">A growing collection inspired by San Miguel de Allende—its parish, rooftops and changing streets. Charcoal drawings begin the collection; watercolors and other views will join them.</p><p class="collection-note" data-cro-localized><span data-detail-lang="es">Obras originales · Envíos internacionales</span><span data-detail-lang="en">Original artworks · Worldwide shipping</span></p></div>
+  <div><p class="kicker" data-cro-localized><span data-detail-lang="es">Dibujo y pintura originales · México</span><span data-detail-lang="en">Original drawings and paintings · Mexico</span></p><h1 id="page-title">Trazos de México</h1></div>
+  <div><p class="hero-copy" data-cro-localized><span data-detail-lang="es">Una colección en crecimiento de dibujos y pinturas originales inspirados en la arquitectura y las calles de México, desde San Miguel de Allende hasta la Ciudad de México.</span><span data-detail-lang="en">A growing collection of original drawings and paintings inspired by the architecture and streets of Mexico, from San Miguel de Allende to Mexico City.</span></p><p class="collection-note" data-cro-localized><span data-detail-lang="es">Obras originales · Envíos internacionales</span><span data-detail-lang="en">Original artworks · Worldwide shipping</span></p></div>
 </section>
 <div class="toolbar"><a href="/retratos-indhira">← Back to Indhira</a><span>Original works · Details</span></div>
-<section class="works" aria-label="Original works">
+<h2 id="san-miguel-heading" class="collection-heading">San Miguel de Allende</h2>
+<section class="works" aria-labelledby="san-miguel-heading">
   <article class="work" id="trazos-10" data-art-id="trazos-10" data-cro-localized>
   <div class="work-carousel" data-work-carousel aria-label="San Miguel Arcángel Parish: View of the Dome: artwork photographs">
     <div class="work-carousel-stage">
@@ -249,7 +250,7 @@ footer{display:flex;justify-content:space-between;gap:20px;margin-top:45px;paddi
   </div>
   </article>
 </section>
-<section aria-labelledby="other-urban"><h2 id="other-urban" data-cro-localized style="margin:0;border-top:1px solid var(--line);padding-top:28px;font:400 clamp(27px,4vw,40px)/1.12 Georgia,serif"><span data-detail-lang="es">Otros trazos urbanos</span><span data-detail-lang="en">Other urban studies</span></h2><div class="works">
+<section aria-labelledby="other-urban"><h2 id="other-urban" class="collection-heading collection-heading-next" data-cro-localized><span data-detail-lang="es">Ciudad de México</span><span data-detail-lang="en">Mexico City</span></h2><div class="works">
   <article class="work" id="trazos-09" data-art-id="trazos-09" data-cro-localized>
   <div class="work-carousel" data-work-carousel aria-label="Torre Latinoamericana, Mexico City: artwork photographs">
     <div class="work-carousel-stage">
@@ -289,7 +290,7 @@ document.querySelectorAll("[data-work-carousel]").forEach(function(carousel){
   dots.forEach(function(dot){dot.addEventListener("click",function(){show(Number(dot.dataset.carouselTo));});});
 });
 </script>
-<script src="bilingual.js?v=20261226-fx" defer></script>
+<script src="bilingual.js?v=20261227-trazos-mexico" defer></script>
 <script src="/analytics-events.js?v=20261222-cro" defer></script>
   <script src="/artwork-magnifier.js?v=20261018-1" defer></script>
 </body>
