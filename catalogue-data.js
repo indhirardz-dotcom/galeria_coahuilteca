@@ -699,11 +699,10 @@ window.GC_ARTWORKS = {
       "en": "Study of San Miguel Arcángel Parish",
       "priceMXN": 6500,
       "size": [
-        35,
+        40,
         50
       ],
-      "sizeApproximate": true,
-      "image": "/images/trazos-san-miguel/parroquia-estudio-azul-petroleo.webp",
+      "image": "/images/trazos-san-miguel/parroquia-50x40-frontal.webp",
       "status": "available",
       "format": "paper",
       "artist": "Indhira",
@@ -719,11 +718,10 @@ window.GC_ARTWORKS = {
       "en": "Torre Latinoamericana, Mexico City",
       "priceMXN": 6500,
       "size": [
-        32,
+        29,
         50
       ],
-      "sizeApproximate": true,
-      "image": "/images/trazos-san-miguel/torre-latinoamericana-azul-petroleo.webp",
+      "image": "/images/trazos-san-miguel/torre-latino-50x29-frontal.webp",
       "status": "available",
       "format": "paper",
       "artist": "Indhira",
