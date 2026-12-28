@@ -702,7 +702,7 @@ window.GC_ARTWORKS = {
         40,
         50
       ],
-      "image": "/images/trazos-san-miguel/parroquia-50x40-frontal.webp",
+      "image": "/images/trazos-san-miguel/parroquia-50x40-frontal-final.webp",
       "status": "available",
       "format": "paper",
       "artist": "Indhira",
@@ -721,7 +721,7 @@ window.GC_ARTWORKS = {
         29,
         50
       ],
-      "image": "/images/trazos-san-miguel/torre-latino-50x29-frontal.webp",
+      "image": "/images/trazos-san-miguel/torre-latino-50x29-frontal-final.webp",
       "status": "available",
       "format": "paper",
       "artist": "Indhira",
