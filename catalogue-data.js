@@ -716,7 +716,7 @@ window.GC_ARTWORKS = {
     {
       "es": "Torre Latinoamericana, Ciudad de México",
       "en": "Torre Latinoamericana, Mexico City",
-      "priceMXN": 6500,
+      "priceMXN": 6000,
       "size": [
         29,
         50
