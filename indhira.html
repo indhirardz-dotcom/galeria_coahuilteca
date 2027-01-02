@@ -766,12 +766,47 @@
       }
 
       .portada {
-        min-height: 90vh;
-        background-position: 58% center;
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+        min-height: 0;
+        background: var(--negro);
+      }
+
+      /* On phones the portrait and the headline occupy separate areas. */
+      .portada::before {
+        content: "";
+        display: block;
+        flex: none;
+        width: 100%;
+        height: clamp(300px, 49vh, 440px);
+        height: clamp(300px, 49svh, 440px);
+        background:
+          linear-gradient(180deg, rgba(0,0,0,.55) 0%, transparent 28%),
+          url("images/optimized/indhira-portada.webp") center 35% / cover no-repeat;
       }
 
       .portada-contenido {
-        padding-bottom: 50px;
+        padding: 30px 0 42px;
+      }
+
+      .portada .eyebrow {
+        margin-bottom: 12px;
+      }
+
+      .portada h1 {
+        font-size: clamp(2.7rem, 10.3vw, 4rem);
+        line-height: 1.04;
+        margin-bottom: 17px;
+      }
+
+      .portada h1 span {
+        margin-top: 12px;
+        letter-spacing: .24em;
+      }
+
+      .portada-texto {
+        margin-bottom: 22px;
       }
 
       .introduccion,
