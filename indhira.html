@@ -294,6 +294,27 @@
       font-size: clamp(1.05rem, 1.7vw, 1.35rem);
     }
 
+    .portada-acciones {
+      display: flex;
+      gap: 12px;
+      align-items: stretch;
+      flex-wrap: wrap;
+    }
+
+    .portada-instagram {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 50px;
+      min-height: 44px;
+      padding: 0 14px;
+    }
+
+    .portada-instagram:focus-visible {
+      outline: 2px solid var(--blanco);
+      outline-offset: 3px;
+    }
+
     /* INTRODUCCIÓN */
 
     .introduccion {
@@ -872,9 +893,18 @@
           territorio político, espacio de memoria y lugar de resistencia.
         </p>
 
-        <a class="boton boton-claro" href="#obra" data-i18n="heroButton">
-          Conocer la obra
-        </a>
+        <div class="portada-acciones">
+          <a class="boton boton-claro" href="#obra" data-i18n="heroButton">
+            Conocer la obra
+          </a>
+          <a class="boton boton-claro portada-instagram" href="https://www.instagram.com/indhira_pintora/" target="_blank" rel="noopener noreferrer" aria-label="Instagram @indhira_pintora" title="Instagram @indhira_pintora">
+            <svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+              <rect x="3" y="3" width="18" height="18" rx="5"></rect>
+              <circle cx="12" cy="12" r="4"></circle>
+              <circle cx="17.5" cy="6.8" r=".8" fill="currentColor" stroke="none"></circle>
+            </svg>
+          </a>
+        </div>
 
       </div>
     </section>
