@@ -493,6 +493,17 @@ html[lang="es"] .gc-testimonials [data-review-lang="es"]{display:inline}
 .gc-testimonial-note{font-size:12px;line-height:1.5;color:#666;margin:12px 0 0}
 @media(max-width:760px){.gc-testimonials{padding:34px 0}.gc-testimonials-head{align-items:flex-start;gap:16px}.gc-testimonials-grid{grid-template-columns:1fr;gap:10px}.gc-testimonial-card{padding:17px}.gc-testimonial-card p{font-size:16px;margin-bottom:12px}.gc-testimonial-links a{flex:1 1 auto;text-align:center}}
 
+
+/* Compact workshop preview, secondary to the artwork featured above. */
+.workshop-announcement{margin:24px 0 0}
+.workshop-announcement-link{display:grid;grid-template-columns:minmax(0,190px) minmax(0,1fr);align-items:center;gap:22px;padding:14px;background:#fffdf9;border:1px solid #ded7ce;border-radius:5px;color:inherit;text-decoration:none;transition:background .2s}
+.workshop-announcement-link:hover,.workshop-announcement-link:focus-visible{background:#f0eae1}
+.workshop-announcement-link img{display:block;width:100%;height:auto;aspect-ratio:760/438;object-fit:cover;border-radius:3px}
+.workshop-announcement-copy h2{font:400 27px/1.15 Georgia,serif;margin:3px 0 6px}
+.workshop-announcement-copy p{font-size:14px;line-height:1.4;color:#5b5853;margin:0 0 5px}
+.workshop-announcement-copy .workshop-announcement-kicker{font-size:10px;color:#8a6b27;letter-spacing:.15em;text-transform:uppercase;margin:0}
+.workshop-announcement-more{font-size:12px;color:#555;text-decoration:underline;text-underline-offset:3px}
+@media(max-width:600px){.workshop-announcement{margin-top:16px}.workshop-announcement-link{grid-template-columns:minmax(0,105px) minmax(0,1fr);padding:10px;gap:12px}.workshop-announcement-copy h2{font-size:21px}.workshop-announcement-copy p{font-size:12px}.workshop-announcement-more{font-size:11px}.workshop-announcement-link img{aspect-ratio:1/1;object-fit:cover}}
 </style>
 <style>
 /* Discreet first-visit newsletter popup */
@@ -626,6 +637,18 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   </div>
 </section>
 
+<aside id="experiences" class="workshop-announcement" aria-labelledby="workshop-announcement-title">
+  <a class="workshop-announcement-link" href="/experiences">
+    <img src="/images/optimized/workshop-hat-teaser.webp" alt="Hand-painted hat with the Parroquia and bougainvillea" width="760" height="438" loading="lazy" decoding="async">
+    <div class="workshop-announcement-copy">
+      <p class="workshop-announcement-kicker">Coming soon</p>
+      <h2 id="workshop-announcement-title">New art experiences</h2>
+      <p><span>Painting on textiles</span> · <span>Acrylic painting for beginners</span></p>
+      <span class="workshop-announcement-more">Discover our upcoming workshops →</span>
+    </div>
+  </a>
+</aside>
+
 <section class="section" id="trazos-san-miguel-collection" aria-label="Featured collections" style="border-top:1px solid #ddd4c8;">
   <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:32px;align-items:stretch;">
     <div style="display:flex;flex-direction:column;">
@@ -724,24 +747,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       </a>
     </div>
 
-  </div>
-</section>
-
-<section class="section" id="experiences">
-  <div class="workshops-grid">
-    <div>
-      <a href="/experiences" class="image-link">
-        <img loading="lazy" decoding="async" src="/images/optimized/workshop-hat-teaser.webp" alt="Hand-painted hat with the Parroquia and bougainvillea" style="height:auto;aspect-ratio:760/438;object-fit:cover;">
-      </a>
-      <a href="/experiences" class="view-more">Discover our upcoming workshops →</a>
-    </div>
-    <div>
-      <p style="color:#8a6b27;letter-spacing:.15em;text-transform:uppercase;font-size:13px;">Coming soon</p>
-      <h2>New art experiences</h2>
-      <p style="color:#666;">Two new workshops are coming: textile painting and acrylic painting for beginners.</p>
-      <p style="color:#666;">Create your own piece of San Miguel.</p>
-      <a class="button" href="/experiences">Explore more →</a>
-    </div>
   </div>
 </section>
 
