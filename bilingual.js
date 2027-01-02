@@ -1,6 +1,21 @@
 (function () {
   const STORAGE_KEY = "gc-language";
   const dictionary = {
+    "New art experiences in San Miguel de Allende | Galería Coahuilteca": "Nuevas experiencias artísticas en San Miguel de Allende | Galería Coahuilteca",
+    "New art experiences": "Nuevas experiencias artísticas",
+    "Create your own piece of San Miguel.": "Crea tu propia pieza de San Miguel.",
+    "Two new workshops led by local artists, inspired by the colors and character of Mexico. No previous experience needed.": "Dos nuevos talleres impartidos por artistas locales, inspirados en los colores y el carácter de México. No necesitas experiencia previa.",
+    "Painting on textiles": "Pintura sobre textiles",
+    "Paint your own hat or textile accessory, inspired by San Miguel’s architecture and flowers.": "Pinta tu propio sombrero o accesorio textil, inspirado en la arquitectura y las flores de San Miguel.",
+    "Acrylic painting for beginners": "Pintura acrílica para principiantes",
+    "Explore color and create your own painting with step-by-step guidance.": "Explora el color y crea tu propia pintura con acompañamiento paso a paso.",
+    "Be the first to hear about the launch.": "Entérate antes que nadie del lanzamiento.",
+    "Receive launch news by email": "Recibir novedades por correo",
+    "Discover our upcoming workshops →": "Conoce nuestros próximos talleres →",
+    "Two new workshops are coming: textile painting and acrylic painting for beginners.": "Próximamente, dos nuevos talleres: pintura sobre textiles y pintura acrílica para principiantes.",
+    "Illustrative preview of the upcoming workshop.": "Imagen ilustrativa del próximo taller.",
+    "By subscribing, you agree to receive occasional gallery news by email. You can unsubscribe at any time.": "Al suscribirte, aceptas recibir noticias ocasionales de la galería por correo. Puedes cancelar tu suscripción en cualquier momento.",
+    "Subscribe and receive your gift": "Suscríbete y recibe tu regalo",
     "Trazos de México | Original Artwork | Galería Coahuilteca": "Trazos de México | Obra original | Galería Coahuilteca",
     "Explore Trazos de México": "Ver Trazos de México",
     "Explore Jacarandas, Trazos de México or request a private oil portrait commission.": "Explora Jacarandas, Trazos de México o solicita un retrato privado al óleo.",

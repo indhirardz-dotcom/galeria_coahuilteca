@@ -13,7 +13,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="robots" content="noindex,follow">
   <title>Join the Gallery List | Galería Coahuilteca</title>
-  <meta name="description" content="Choose email or WhatsApp to receive exhibition invitations and news from Galería Coahuilteca in San Miguel de Allende.">
+  <meta name="description" content="Subscribe by email to receive gallery news and your printable artwork gift.">
 
   <style>
     *{box-sizing:border-box}
@@ -82,7 +82,7 @@
       font-size:16px;
     }
 
-    button,.whatsapp{
+    button{
       padding:17px 25px;
       border:1px solid #111;
       border-radius:0;
@@ -93,31 +93,6 @@
       letter-spacing:.12em;
       text-decoration:none;
       text-transform:uppercase;
-    }
-
-    .divider{
-      display:flex;
-      align-items:center;
-      gap:15px;
-      margin:30px 0;
-      color:#888;
-      font-size:12px;
-      letter-spacing:.15em;
-      text-transform:uppercase;
-    }
-
-    .divider::before,.divider::after{
-      content:"";
-      flex:1;
-      height:1px;
-      background:#ccc;
-    }
-
-    .whatsapp{
-      display:block;
-      width:100%;
-      background:transparent;
-      color:#111;
     }
 
     .privacy{
@@ -192,18 +167,12 @@
       <input type="hidden" name="_subject" value="New Galería Coahuilteca newsletter subscription">
       <input type="hidden" name="_template" value="table">
       <input type="hidden" name="_captcha" value="false">
-      <button type="submit" aria-live="polite">Subscribe</button>
+      <button type="submit" aria-live="polite">Subscribe and receive your gift</button>
     </form>
     <p id="subscribeProgress" role="status" hidden>Sending your request. Please wait here for your digital gift.</p>
     <div id="subscribeResult" role="status" style="display:none;margin:22px 0;line-height:1.6"></div>
 
-    <div class="divider">or</div>
-
-    <a class="whatsapp" href="https://wa.me/524152169737?text=Hi%2C%20I%20would%20like%20to%20receive%20exhibition%20invitations%20and%20news%20from%20Galer%C3%ADa%20Coahuilteca%20by%20WhatsApp." target="_blank" rel="noopener">
-      Continue with WhatsApp
-    </a>
-
-    <p class="privacy">Choose one option. Occasional messages only. You can unsubscribe at any time.</p>
+    <p class="privacy">By subscribing, you agree to receive occasional gallery news by email. You can unsubscribe at any time.</p>
 
     <a class="back" href="/">Visit the gallery website →</a>
   </main>
@@ -242,13 +211,13 @@
         progress.hidden=true;
         result.textContent='Could not submit. Please try again.';
         result.style.display='block';
-        button.textContent='Subscribe';
+        button.textContent='Subscribe and receive your gift';
         button.disabled=false;
       }
     });
   })();
   </script>
-  <script src="bilingual.js?v=20261222-cro" defer></script>
+  <script src="bilingual.js?v=20270102-workshops" defer></script>
   <script src="/analytics-events.js?v=20261222-cro" defer></script>
 </body>
 </html>
